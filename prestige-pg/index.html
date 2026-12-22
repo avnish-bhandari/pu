@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions-Pg</title>
+
+    <!-- Main Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" integrity="sha384-Bk5cbLkZQ5raZ0+H2/+VbfYx3WpvxvQK4zqXZr7sYODuaX7bKXoSOnipQxkaS8sv" crossorigin="anonymous">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar Section (Sticky on desktop, non-sticky on mobile) -->
+    <header class="navbar-overlay top-0 start-0 end-0 pt-1 pt-md-3">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark prestige-navbar px-3 px-lg-4 py-1 py-lg-2 mx-auto" aria-label="Main navigation">
+                <a class="navbar-brand d-flex align-items-center py-1" href="#">
+                    <img src="images/logo.svg" alt="Prestige University" class="navbar-logo">
+                </a>
+
+                <button class="navbar-toggler border-0 shadow-none py-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+                    <ul class="navbar-nav align-items-lg-center gap-lg-1 me-lg-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#highlights">Highlights</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#why-pu">Why PU</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#mba-program">MBA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#admissions-process">Admissions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#faq">FAQ</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center mt-2 mt-lg-0 pb-2 pb-lg-0">
+                        <a href="#heroAdmissionsForm" class="btn btn-light btn-sm px-3 fw-semibold prestige-btn-solid">Apply now</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+        <div class="container hero-inner">
+            <div class="row g-4 g-lg-5 align-items-center justify-content-between">
+                <!-- Left Column: Content over Hero Image -->
+                <div class="col-lg-6 col-xl-7 text-white">
+                    <p class="prestige-hero-eyebrow text-uppercase mb-3">
+                        Prestige University &bull; Master's
+                    </p>
+                    <h1 class="hero-overlay-title mb-3">
+                        Analytics-Embedded Master's <em class="fst-italic fw-normal">Programs</em>
+                    </h1>
+                    <p class="hero-overlay-text mb-0">
+                        2-year MBA, M.Sc. in Data Science, and Executive MBA pathways with live industry projects and corporate internships.
+                    </p>
+                </div>
+
+                <!-- Right Column: Admissions Inquiry Form over Hero Image -->
+                <div class="col-lg-6 col-xl-5">
+                    <div class="hero-form-card p-4 p-md-4 shadow-lg">
+                        <h2 class="hero-form-title h5 fw-bold mb-1">Apply for Master's 2026</h2>
+                        <p class="hero-form-subtitle small mb-3">Get program brochures, eligibility, and admission updates.</p>
+
+                        <form id="heroAdmissionsForm" novalidate>
+                            <div class="mb-2">
+                                <label for="applicantName" class="form-label visually-hidden">Full Name</label>
+                                <input type="text" class="form-control prestige-input" id="applicantName" placeholder="Full Name" required>
+                            </div>
+                            <div class="mb-2">
+                                <label for="applicantEmail" class="form-label visually-hidden">Email Address</label>
+                                <input type="email" class="form-control prestige-input" id="applicantEmail" placeholder="Email Address" required>
+                            </div>
+                            <div class="mb-2">
+                                <label for="applicantPhone" class="form-label visually-hidden">Phone Number</label>
+                                <input type="tel" class="form-control prestige-input" id="applicantPhone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="applicantProgram" class="form-label visually-hidden">Select Program</label>
+                                <select class="form-select prestige-input" id="applicantProgram" required>
+                                    <option value="" selected disabled>Select Master's Program</option>
+                                    <option value="MBA">MBA (Master of Business Administration)</option>
+                                    <option value="M.Sc. Data Science">M.Sc. in Data Science</option>
+                                    <option value="Executive MBA (XMP)">Executive MBA (XMP)</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn w-100 py-2 prestige-cta-btn">Submit Application</button>
+                            <div id="heroFormFeedback" class="small mt-2 d-none" role="status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Marquee Strip (20vh) -->
+    <div class="marquee-strip d-flex align-items-center overflow-hidden" aria-label="Program highlights">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>Admissions Open 2026</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>MBA (Analytics-Embedded)</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>M.Sc. in Data Science</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>Executive MBA (XMP)</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>5-Month Corporate Internship</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>NEP 2020 Multi-Path Learning</span>
+                <span class="marquee-sep">&bull;</span>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                <span>Admissions Open 2026</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>MBA (Analytics-Embedded)</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>M.Sc. in Data Science</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>Executive MBA (XMP)</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>5-Month Corporate Internship</span>
+                <span class="marquee-sep">&bull;</span>
+                <span>NEP 2020 Multi-Path Learning</span>
+                <span class="marquee-sep">&bull;</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About the Program Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container py-md-4">
+            <div class="row g-4 align-items-end justify-content-between mb-4 pb-2">
+                <div class="col-lg-6">
+                    <p class="about-eyebrow text-uppercase mb-2">Postgraduate Pathways</p>
+                    <h2 class="about-title mb-0">
+                        About the <em class="fst-italic">Program</em>
+                    </h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="about-subtitle mb-0">
+                        Together, these Programs exemplify PU’s commitment to shaping professionals who lead with knowledge, skill and purpose.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- MBA Card -->
+                <div class="col-lg-6">
+                    <div class="program-card h-100 p-4 p-md-5">
+                        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3 mb-3">
+                            <div class="program-icon-box d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                <i class="bi bi-briefcase"></i>
+                            </div>
+                            <h3 class="program-card-title h4 fw-bold mb-0">
+                                MBA (Master of Business Administration)
+                            </h3>
+                        </div>
+                        <p class="program-card-text mb-4">
+                            A two-year, industry-focused master’s degree equipping graduates with leadership, analytical and entrepreneurial capabilities through immersive projects, internships and global exposure.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 pt-3 border-top program-meta">
+                            <span><i class="bi bi-clock me-1"></i>2 Years</span>
+                            <span><i class="bi bi-kanban me-1"></i>Immersive Projects</span>
+                            <span><i class="bi bi-globe2 me-1"></i>Global Exposure</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MSc Card -->
+                <div class="col-lg-6">
+                    <div class="program-card h-100 p-4 p-md-5">
+                        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3 mb-3">
+                            <div class="program-icon-box d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                <i class="bi bi-cpu"></i>
+                            </div>
+                            <h3 class="program-card-title h4 fw-bold mb-0">
+                                MSc (Master of Data Science)
+                            </h3>
+                        </div>
+                        <p class="program-card-text mb-4">
+                            A rigorous Program preparing professionals for data scientist, AI engineer and analytics consultant roles. Students engage with real-world datasets, hands-on coding labs and industry mentors to convert insight into impact.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 pt-3 border-top program-meta">
+                            <span><i class="bi bi-database me-1"></i>Real-World Datasets</span>
+                            <span><i class="bi bi-code-slash me-1"></i>Coding Labs</span>
+                            <span><i class="bi bi-person-check me-1"></i>Industry Mentors</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Highlights Section -->
+    <section id="highlights" class="highlights-section py-5">
+        <div class="container py-md-4">
+            <div class="row g-4 align-items-end justify-content-between mb-4 pb-2">
+                <div class="col-lg-7">
+                    <p class="about-eyebrow text-uppercase mb-2">Key Highlights</p>
+                    <h2 class="about-title mb-0">
+                        Built for Academic &amp; <em class="fst-italic">Career Excellence</em>
+                    </h2>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <p class="about-subtitle mb-3 text-lg-start">
+                        Six pillars that define postgraduate learning, industry readiness, and career outcomes at Prestige University.
+                    </p>
+                    <a href="#heroAdmissionsForm" class="btn px-4 py-2 prestige-cta-btn d-inline-flex align-items-center gap-2">
+                        <span>Apply Now</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6 Expanding Highlight Panels -->
+            <div class="highlights-accordion" id="highlightsAccordion">
+                <!-- 1 -->
+                <div class="highlight-panel highlight-theme-1 is-active" tabindex="0">
+                    <div class="highlight-collapsed">
+                        <span class="highlight-num">01</span>
+                        <span class="highlight-vertical-title">UGC-Recognized, Member of AIU</span>
+                    </div>
+                    <div class="highlight-expanded">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <span class="highlight-num-lg">01</span>
+                            <span class="highlight-icon"><i class="bi bi-patch-check"></i></span>
+                        </div>
+                        <div>
+                            <h3 class="highlight-title mb-3">UGC-Recognized, Member of AIU</h3>
+                            <p class="highlight-desc mb-0">
+                                Nationally recognized postgraduate degrees backed by the University Grants Commission and Association of Indian Universities for global academic credibility.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="highlight-panel highlight-theme-2" tabindex="0">
+                    <div class="highlight-collapsed">
+                        <span class="highlight-num">02</span>
+                        <span class="highlight-vertical-title">CAT 2025 Member Institution</span>
+                    </div>
+                    <div class="highlight-expanded">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <span class="highlight-num-lg">02</span>
+                            <span class="highlight-icon"><i class="bi bi-award"></i></span>
+                        </div>
+                        <div>
+                            <h3 class="highlight-title mb-3">CAT 2025 Member Institution</h3>
+                            <p class="highlight-desc mb-0">
+                                Official CAT 2025 participating institution accepting national management aptitude scores for merit-based postgraduate admissions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="highlight-panel highlight-theme-3" tabindex="0">
+                    <div class="highlight-collapsed">
+                        <span class="highlight-num">03</span>
+                        <span class="highlight-vertical-title">Student Scholarships Programs</span>
+                    </div>
+                    <div class="highlight-expanded">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <span class="highlight-num-lg">03</span>
+                            <span class="highlight-icon"><i class="bi bi-mortarboard"></i></span>
+                        </div>
+                        <div>
+                            <h3 class="highlight-title mb-3">Student Scholarships Programs</h3>
+                            <p class="highlight-desc mb-0">
+                                Merit-based scholarships and financial aid pathways designed to reward academic excellence and support high-potential postgraduate scholars.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="highlight-panel highlight-theme-4" tabindex="0">
+                    <div class="highlight-collapsed">
+                        <span class="highlight-num">04</span>
+                        <span class="highlight-vertical-title">Industry-Integrated Curriculum</span>
+                    </div>
+                    <div class="highlight-expanded">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <span class="highlight-num-lg">04</span>
+                            <span class="highlight-icon"><i class="bi bi-layers"></i></span>
+                        </div>
+                        <div>
+                            <h3 class="highlight-title mb-3">Industry-Integrated Curriculum</h3>
+                            <p class="highlight-desc mb-0">
+                                Analytics-embedded coursework, live business simulations, and hands-on coding labs co-designed with practicing industry leaders.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="highlight-panel highlight-theme-5" tabindex="0">
+                    <div class="highlight-collapsed">
+                        <span class="highlight-num">05</span>
+                        <span class="highlight-vertical-title">5-Month Industry Internship</span>
+                    </div>
+                    <div class="highlight-expanded">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <span class="highlight-num-lg">05</span>
+                            <span class="highlight-icon"><i class="bi bi-briefcase"></i></span>
+                        </div>
+                        <div>
+                            <h3 class="highlight-title mb-3">5-Month Industry Internship</h3>
+                            <p class="highlight-desc mb-0">
+                                Extended five-month corporate immersion allowing students to solve real enterprise challenges and build pre-placement momentum.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="highlight-panel highlight-theme-6" tabindex="0">
+                    <div class="highlight-collapsed">
+                        <span class="highlight-num">06</span>
+                        <span class="highlight-vertical-title">Structured Placement Assistance</span>
+                    </div>
+                    <div class="highlight-expanded">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <span class="highlight-num-lg">06</span>
+                            <span class="highlight-icon"><i class="bi bi-graph-up-arrow"></i></span>
+                        </div>
+                        <div>
+                            <h3 class="highlight-title mb-3">Structured Placement Assistance</h3>
+                            <p class="highlight-desc mb-0">
+                                Dedicated career mentorship, mock interviews, portfolio reviews, and direct campus recruitment drives with leading global enterprises.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Master's at PU Section -->
+    <section id="why-pu" class="why-pu-section py-5">
+        <div class="container py-md-4">
+            <div class="mb-4 pb-2">
+                <p class="about-eyebrow text-uppercase mb-2">Why Master's at PU</p>
+                <h2 class="about-title mb-0">
+                    Education Designed for <em class="fst-italic">Real Impact</em>
+                </h2>
+            </div>
+
+            <div class="why-pu-accordion" id="whyPuAccordion">
+                <!-- 01 -->
+                <div class="why-pu-item is-open">
+                    <button type="button" class="why-pu-trigger w-100 text-start" aria-expanded="true">
+                        <div class="row align-items-center g-3 w-100 m-0">
+                            <div class="col-auto">
+                                <span class="why-pu-num">01</span>
+                            </div>
+                            <div class="col-lg-5">
+                                <h3 class="why-pu-title mb-0">Offer Industry-Relevant Education</h3>
+                            </div>
+                            <div class="col-lg">
+                                <p class="why-pu-summary mb-0">
+                                    Skill-focused courses, co-op programs, and interdisciplinary learning with industry faculty.
+                                </p>
+                            </div>
+                            <div class="col-auto ms-auto">
+                                <span class="why-pu-toggle-icon" aria-hidden="true">
+                                    <i class="bi bi-dash"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </button>
+                    <div class="why-pu-body">
+                        <div class="row justify-content-between align-items-center g-4 pt-2 pb-4 px-3 px-md-4">
+                            <div class="col-lg-7">
+                                <ul class="why-pu-list list-unstyled mb-0">
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Courses addressing specific industry skill needs &amp; involving faculty.</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Co-op Programs &amp; capstone projects with industry.</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Interdisciplinary learning by focusing on design, security, ethics, law, policy.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-4 d-flex flex-column align-items-start align-items-lg-end gap-3">
+                                <img src="https://d1zonb7pzomobl.cloudfront.net/wp-content/uploads/2025/11/universities-for-undergraduates-in-india-scaled-1.jpg" alt="Industry-Relevant Education at Prestige University" class="why-pu-img img-fluid">
+                                <a href="#heroAdmissionsForm" class="why-pu-link">
+                                    <span>Apply for 2026</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 02 -->
+                <div class="why-pu-item">
+                    <button type="button" class="why-pu-trigger w-100 text-start" aria-expanded="false">
+                        <div class="row align-items-center g-3 w-100 m-0">
+                            <div class="col-auto">
+                                <span class="why-pu-num">02</span>
+                            </div>
+                            <div class="col-lg-5">
+                                <h3 class="why-pu-title mb-0">Build Next-Generation Value-Based Leaders</h3>
+                            </div>
+                            <div class="col-lg">
+                                <p class="why-pu-summary mb-0">
+                                    Emerging tech applications, start-up incubation, mentorship, and entrepreneurial agility.
+                                </p>
+                            </div>
+                            <div class="col-auto ms-auto">
+                                <span class="why-pu-toggle-icon" aria-hidden="true">
+                                    <i class="bi bi-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </button>
+                    <div class="why-pu-body">
+                        <div class="row justify-content-between align-items-center g-4 pt-2 pb-4 px-3 px-md-4">
+                            <div class="col-lg-7">
+                                <ul class="why-pu-list list-unstyled mb-0">
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Business applications of game-changing technologies like AI, Robotics, Augmented &amp; Virtual reality.</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Support to promising start-ups in residence; industry mentors; in-house production facility.</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Experience to build an entrepreneurial mind set &amp; agility, which is equally necessary for large corporates.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-4 d-flex flex-column align-items-start align-items-lg-end gap-3">
+                                <img src="https://d1zonb7pzomobl.cloudfront.net/wp-content/uploads/2025/11/scholarships-for-undergraduate-students.jpg" alt="Next-Generation Value-Based Leaders at Prestige University" class="why-pu-img img-fluid">
+                                <a href="#heroAdmissionsForm" class="why-pu-link">
+                                    <span>Apply for 2026</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 03 -->
+                <div class="why-pu-item">
+                    <button type="button" class="why-pu-trigger w-100 text-start" aria-expanded="false">
+                        <div class="row align-items-center g-3 w-100 m-0">
+                            <div class="col-auto">
+                                <span class="why-pu-num">03</span>
+                            </div>
+                            <div class="col-lg-5">
+                                <h3 class="why-pu-title mb-0">Solve Real-World Problems</h3>
+                            </div>
+                            <div class="col-lg">
+                                <p class="why-pu-summary mb-0">
+                                    Faculty-led and corporate-collaborative research on vital global challenges.
+                                </p>
+                            </div>
+                            <div class="col-auto ms-auto">
+                                <span class="why-pu-toggle-icon" aria-hidden="true">
+                                    <i class="bi bi-plus"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </button>
+                    <div class="why-pu-body">
+                        <div class="row justify-content-between align-items-center g-4 pt-2 pb-4 px-3 px-md-4">
+                            <div class="col-lg-7">
+                                <ul class="why-pu-list list-unstyled mb-0">
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Faculty-led research, as well as research as a core part of student curriculum.</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Research on core industry problems in collaboration with corporates &amp; universities.</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2-circle"></i>
+                                        <span>Interdisciplinary thematic research on areas vital to our world (agriculture, climate, health, freshwater).</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-4 d-flex flex-column align-items-start align-items-lg-end gap-3">
+                                <img src="https://pu-wp-site.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/12/09144556/susan-q-yin-2JIvboGLeho-unsplash-1024x683.jpg" alt="Research and Problem Solving at Prestige University" class="why-pu-img img-fluid">
+                                <a href="#heroAdmissionsForm" class="why-pu-link">
+                                    <span>Apply for 2026</span>
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Work With (Falling Balls Section) -->
+    <section id="partners" class="partners-section py-5">
+        <div class="container py-md-4">
+            <div class="partners-stage" id="partnersStage">
+                <div class="partners-heading text-center">
+                    <h2 class="partners-title mb-2">Who we <em class="fst-italic">work with</em></h2>
+                    <p class="partners-sub mb-0">Global recruiters &amp; industry partners</p>
+                </div>
+
+                <!-- Falling Recruiter Balls (SVG Company Logos) -->
+                <div class="partner-ball ball-1" title="Deloitte">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="21" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="18" fill="#ffffff">Deloitte<tspan fill="#002147">.</tspan></text></svg>
+                </div>
+                <div class="partner-ball ball-2" title="McKinsey &amp; Company">
+                    <svg viewBox="0 0 110 32" class="partner-svg"><text x="55" y="15" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="14" fill="#ffffff">McKinsey</text><text x="55" y="27" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="rgba(255,255,255,0.85)">&amp; Company</text></svg>
+                </div>
+                <div class="partner-ball ball-3" title="Goldman Sachs">
+                    <svg viewBox="0 0 110 34" class="partner-svg"><rect x="33" y="4" width="44" height="26" rx="2" fill="none" stroke="#ffffff" stroke-width="1.5"/><text x="55" y="16" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="9" fill="#ffffff">Goldman</text><text x="55" y="26" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="9" fill="#ffffff">Sachs</text></svg>
+                </div>
+                <div class="partner-ball ball-4" title="Accenture">
+                    <svg viewBox="0 0 110 34" class="partner-svg"><path d="M52 5 L60 9 L52 13" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><text x="55" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#ffffff">accenture</text></svg>
+                </div>
+                <div class="partner-ball ball-5" title="KPMG">
+                    <svg viewBox="0 0 110 32" class="partner-svg"><rect x="23" y="6" width="64" height="20" fill="none" stroke="#ffffff" stroke-width="1.6"/><text x="55" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" letter-spacing="2" fill="#ffffff">KPMG</text></svg>
+                </div>
+                <div class="partner-ball ball-6" title="TCS">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="2" fill="#ffffff">tcs</text><circle cx="77" cy="10" r="2.5" fill="#002147"/></svg>
+                </div>
+                <div class="partner-ball ball-7" title="Infosys">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#ffffff">Infosys</text></svg>
+                </div>
+                <div class="partner-ball ball-8" title="PwC">
+                    <svg viewBox="0 0 110 32" class="partner-svg"><rect x="64" y="6" width="12" height="7" fill="#002147"/><text x="48" y="23" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="17" fill="#ffffff">pwc</text></svg>
+                </div>
+                <div class="partner-ball ball-9" title="EY">
+                    <svg viewBox="0 0 110 32" class="partner-svg"><polygon points="36,8 74,4 74,9 36,11" fill="#002147"/><text x="55" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="#ffffff">EY</text></svg>
+                </div>
+                <div class="partner-ball ball-10" title="Amazon">
+                    <svg viewBox="0 0 110 32" class="partner-svg"><text x="55" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">amazon</text><path d="M34 22 Q55 29 76 22" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <div class="partner-ball ball-11" title="Microsoft">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><rect x="14" y="8" width="6" height="6" fill="#ffffff"/><rect x="21" y="8" width="6" height="6" fill="#002147"/><rect x="14" y="15" width="6" height="6" fill="#002147"/><rect x="21" y="15" width="6" height="6" fill="#ffffff"/><text x="64" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="12" fill="#ffffff">Microsoft</text></svg>
+                </div>
+                <div class="partner-ball ball-12" title="HDFC Bank">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><rect x="16" y="8" width="14" height="14" fill="none" stroke="#ffffff" stroke-width="2"/><rect x="20" y="12" width="6" height="6" fill="#002147"/><text x="64" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" fill="#ffffff">HDFC</text></svg>
+                </div>
+                <div class="partner-ball ball-13" title="Wipro">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><circle cx="24" cy="15" r="5" fill="none" stroke="#ffffff" stroke-width="2"/><text x="62" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ffffff">wipro</text></svg>
+                </div>
+                <div class="partner-ball ball-14" title="IBM">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="22" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="20" letter-spacing="3" fill="#ffffff">IBM</text></svg>
+                </div>
+                <div class="partner-ball ball-15" title="Capgemini">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#ffffff">Capgemini</text></svg>
+                </div>
+                <div class="partner-ball ball-16" title="Cognizant">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#ffffff">Cognizant</text></svg>
+                </div>
+                <div class="partner-ball ball-17" title="Zoho">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="1.5" fill="#ffffff">ZOHO</text></svg>
+                </div>
+                <div class="partner-ball ball-18" title="Flipkart">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-style="italic" font-weight="800" font-size="15" fill="#ffffff">Flipkart</text></svg>
+                </div>
+                <div class="partner-ball ball-19" title="Oracle">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="1.5" fill="#ffffff">ORACLE</text></svg>
+                </div>
+                <div class="partner-ball ball-20" title="Adobe">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><text x="55" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="#ffffff">Adobe</text></svg>
+                </div>
+                <div class="partner-ball ball-21" title="SAP">
+                    <svg viewBox="0 0 110 30" class="partner-svg"><polygon points="28,7 82,7 72,24 28,24" fill="#002147"/><text x="52" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" fill="#ffffff">SAP</text></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MBA Program Tabbed Section -->
+    <section id="mba-program" class="mba-section py-5">
+        <div class="container py-md-4">
+            <div class="row g-4 align-items-end justify-content-between mb-4 pb-2">
+                <div class="col-lg-6">
+                    <p class="about-eyebrow text-uppercase mb-2">Curriculum &amp; Exposure</p>
+                    <h2 class="about-title mb-3">
+                        MBA <em class="fst-italic">Program</em>
+                    </h2>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="mba-stat-tag"><i class="bi bi-calendar3 me-1"></i>2 Years</span>
+                        <span class="mba-stat-tag"><i class="bi bi-layers me-1"></i>3 Semesters</span>
+                        <span class="mba-stat-tag"><i class="bi bi-journal-bookmark me-1"></i>28 Courses</span>
+                        <span class="mba-stat-tag"><i class="bi bi-briefcase me-1"></i>5-Month Internship</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <p class="about-subtitle mb-0">
+                        The MBA Programs is a 2-year, 3-semester curriculum featuring 28 carefully designed courses that build a solid foundation in management and industry-driven learning. It offers specialization through functional majors, sectorial minors, and hands-on industry exposure, culminating in a comprehensive 5-month internship for real-world professional experience.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bootstrap Tabs -->
+            <ul class="nav mba-tabs gap-2 mb-4" id="mbaTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="specialization-tab" data-bs-toggle="tab" data-bs-target="#specialization-pane" type="button" role="tab" aria-controls="specialization-pane" aria-selected="true">
+                        <i class="bi bi-grid-1x2 me-2"></i>Programs specialization
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="internship-tab" data-bs-toggle="tab" data-bs-target="#internship-pane" type="button" role="tab" aria-controls="internship-pane" aria-selected="false">
+                        <i class="bi bi-briefcase me-2"></i>5 Month Internship
+                    </button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="mbaTabContent">
+                <!-- Tab 1: Programs specialization -->
+                <div class="tab-pane fade show active" id="specialization-pane" role="tabpanel" aria-labelledby="specialization-tab" tabindex="0">
+                    <div class="row g-4">
+                        <!-- Functional Major Specialization -->
+                        <div class="col-lg-6">
+                            <div class="mba-card h-100 p-4 p-md-5">
+                                <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3 mb-4">
+                                    <div class="program-icon-box d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                        <i class="bi bi-award"></i>
+                                    </div>
+                                    <h3 class="program-card-title h4 fw-bold mb-0">
+                                        Functional Major Specialization
+                                    </h3>
+                                </div>
+                                <ul class="mba-spec-list list-unstyled mb-0">
+                                    <li><i class="bi bi-check2-circle"></i><span>Marketing</span></li>
+                                    <li><i class="bi bi-check2-circle"></i><span>Finance</span></li>
+                                    <li><i class="bi bi-check2-circle"></i><span>Human Resource</span></li>
+                                    <li><i class="bi bi-check2-circle"></i><span>Operations &amp; Supply Chain</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Sectorial Minor Specialization -->
+                        <div class="col-lg-6">
+                            <div class="mba-card h-100 p-4 p-md-5">
+                                <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3 mb-4">
+                                    <div class="program-icon-box mba-icon-accent d-inline-flex align-items-center justify-content-center flex-shrink-0">
+                                        <i class="bi bi-diagram-3"></i>
+                                    </div>
+                                    <h3 class="program-card-title h4 fw-bold mb-0">
+                                        Sectorial Minor Specialization
+                                    </h3>
+                                </div>
+                                <ul class="mba-spec-list list-unstyled mb-0">
+                                    <li><i class="bi bi-check2-circle"></i><span>E-Business</span></li>
+                                    <li><i class="bi bi-check2-circle"></i><span>Banking &amp; Financial Analytics</span></li>
+                                    <li><i class="bi bi-check2-circle"></i><span>Food &amp; Agri Business</span></li>
+                                    <li><i class="bi bi-check2-circle"></i><span>Energy &amp; Sustainability</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: 5 Month Internship -->
+                <div class="tab-pane fade" id="internship-pane" role="tabpanel" aria-labelledby="internship-tab" tabindex="0">
+                    <div class="mba-card p-3 p-md-5">
+                        <div class="row g-3 g-lg-4 align-items-center">
+                            <div class="col-lg-5">
+                                <div class="program-icon-box mb-3 d-inline-flex align-items-center justify-content-center">
+                                    <i class="bi bi-building-check"></i>
+                                </div>
+                                <h3 class="program-card-title h4 fw-bold mb-3">
+                                    Mandatory 5-Month Industry Internship
+                                </h3>
+                                <p class="program-card-text mb-0">
+                                    At Prestige University, we believe that true learning extends beyond the classroom. To ensure our students gain hands-on industry experience and practical insights, our MBA Programs includes a mandatory five-month internship with leading organizations across diverse sectors.
+                                </p>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="mba-internship-box p-3 p-md-4">
+                                    <h4 class="h5 fw-bold mb-3" style="color: var(--primary-blue);">Why a 5-Month Internship?</h4>
+                                    <ul class="why-pu-list list-unstyled mb-0">
+                                        <li>
+                                            <i class="bi bi-check2-circle"></i>
+                                            <span>Understand industry operations, trends, and challenges firsthand.</span>
+                                        </li>
+                                        <li>
+                                            <i class="bi bi-check2-circle"></i>
+                                            <span>Apply classroom knowledge to solve real business problems.</span>
+                                        </li>
+                                        <li>
+                                            <i class="bi bi-check2-circle"></i>
+                                            <span>Build a strong professional network and enhance employability.</span>
+                                        </li>
+                                        <li>
+                                            <i class="bi bi-check2-circle"></i>
+                                            <span>Develop leadership, communication, and problem-solving skills essential for success in today’s dynamic workplace.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Infographic Admission Process Section -->
+    <section id="admissions-process" class="process-section py-5">
+        <div class="container py-md-4">
+            <div class="row g-4 align-items-end justify-content-between mb-5">
+                <div class="col-lg-6">
+                    <p class="about-eyebrow text-uppercase mb-2">Step-by-Step Journey</p>
+                    <h2 class="about-title mb-0">
+                        Admission <em class="fst-italic">Process</em>
+                    </h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="about-subtitle mb-0">
+                        Select any stage in the infographic below to view eligibility, documents, and next steps for Master's 2026 admissions.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Split Infographic Timeline + Detail Card -->
+            <div class="row g-4 align-items-start">
+                <!-- Left: Connected Vertical Infographic Spine (9 Stages) -->
+                <div class="col-lg-5">
+                    <div class="process-timeline position-relative" id="processSteps">
+                        <div class="process-timeline-track" aria-hidden="true">
+                            <div class="process-timeline-fill" id="processLineFill"></div>
+                        </div>
+
+                        <button type="button" class="process-step-btn is-active" data-step="0" aria-pressed="true">
+                            <span class="process-step-badge">01</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Eligibility Criteria</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="1" aria-pressed="false">
+                            <span class="process-step-badge">02</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Application Fee &amp; Entrance Exam</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="2" aria-pressed="false">
+                            <span class="process-step-badge">03</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Application Submission</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="3" aria-pressed="false">
+                            <span class="process-step-badge">04</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Required Documents</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="4" aria-pressed="false">
+                            <span class="process-step-badge">05</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Screening &amp; Shortlisting</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="5" aria-pressed="false">
+                            <span class="process-step-badge">06</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Personal Interaction / Interview</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="6" aria-pressed="false">
+                            <span class="process-step-badge">07</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Selection &amp; Offer Letter</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="7" aria-pressed="false">
+                            <span class="process-step-badge">08</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Program Fees Payment</span>
+                        </button>
+                        <button type="button" class="process-step-btn" data-step="8" aria-pressed="false">
+                            <span class="process-step-badge">09</span>
+                            <span class="process-step-connector" aria-hidden="true"></span>
+                            <span class="process-step-label">Orientation &amp; Commencement</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Step Detail Card with Image -->
+                <div class="col-lg-7">
+                    <div class="process-detail-card p-3 p-md-4" id="processDetailCard" aria-live="polite">
+                        <div class="process-detail-scroll" id="processDetailScroll">
+                            <div class="process-media-box mb-3">
+                                <img src="https://d1zonb7pzomobl.cloudfront.net/wp-content/uploads/2025/11/universities-for-undergraduates-in-india-scaled-1.jpg" alt="Prestige University Admissions" class="process-detail-img img-fluid" id="processDetailImg">
+                            </div>
+
+                            <span class="process-stage-tag mb-2 d-inline-block" id="processStageTag">Step 01 of 09</span>
+                            <h3 class="program-card-title h3 fw-bold mb-3" id="processDetailTitle">
+                                Eligibility Criteria
+                            </h3>
+                            <div id="processDetailContent" class="process-detail-content pb-2">
+                                <ul class="process-clean-list mb-0">
+                                    <li>Minimum Bachelor’s Degree from a recognized university.</li>
+                                    <li>Minimum 50% in Class 10, Class 12 and the undergraduate degree.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 mt-2 border-top" style="border-color: var(--primary-bg) !important;">
+                            <div class="d-flex gap-2">
+                                <button type="button" class="btn btn-sm px-3 process-nav-btn" id="processPrevBtn" disabled>
+                                    &larr; Previous
+                                </button>
+                                <button type="button" class="btn btn-sm px-3 process-nav-btn" id="processNextBtn">
+                                    Next Step &rarr;
+                                </button>
+                            </div>
+                            <a href="#heroAdmissionsForm" class="btn px-4 py-2 prestige-cta-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frequently Asked Questions Section -->
+    <section id="faq" class="faq-section py-5">
+        <div class="container py-md-4">
+            <div class="faq-shell p-4 p-md-5">
+                <div class="row g-4 g-lg-5 align-items-start">
+                    <!-- Left Column: Heading & Category Tabs -->
+                    <div class="col-lg-5">
+                        <p class="about-eyebrow text-uppercase mb-3">Frequently Asked Questions</p>
+                        <h2 class="faq-title mb-3">
+                            Frequently asked <br><span class="faq-title-accent fst-italic">questions</span>
+                        </h2>
+                        <p class="about-subtitle mb-4">
+                            Explore key details about program structure, specializations, internships, and career pathways at Prestige University.
+                        </p>
+
+                        <!-- Category Tabs -->
+                        <ul class="nav flex-column flex-sm-row flex-lg-column gap-2 faq-tabs" id="faqTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active w-100 text-start" id="faq-mba-tab" data-bs-toggle="tab" data-bs-target="#faq-mba-pane" type="button" role="tab" aria-controls="faq-mba-pane" aria-selected="true">
+                                    <span class="faq-tab-num me-2">01</span>About the MBA Program
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link w-100 text-start" id="faq-msc-tab" data-bs-toggle="tab" data-bs-target="#faq-msc-pane" type="button" role="tab" aria-controls="faq-msc-pane" aria-selected="false">
+                                    <span class="faq-tab-num me-2">02</span>About MSc Programs
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Right Column: Accordion Cards -->
+                    <div class="col-lg-7">
+                        <div class="tab-content" id="faqTabContent">
+                            <!-- Category 1: About the MBA Program -->
+                            <div class="tab-pane fade show active" id="faq-mba-pane" role="tabpanel" aria-labelledby="faq-mba-tab" tabindex="0">
+                                <div class="accordion faq-accordion" id="faqMbaAccordion">
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mbaFaq1" aria-expanded="true" aria-controls="mbaFaq1">
+                                                <span>What is the duration and structure of the MBA Program?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mbaFaq1" class="accordion-collapse collapse show" data-bs-parent="#faqMbaAccordion">
+                                            <div class="accordion-body faq-body">
+                                                The MBA at Prestige University is a two-year full-time residential Program that combines academic excellence with practical learning. The curriculum is designed around global business standards and includes a five-month industry internship for hands-on experience.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mbaFaq2" aria-expanded="false" aria-controls="mbaFaq2">
+                                                <span>What specializations are offered?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mbaFaq2" class="accordion-collapse collapse" data-bs-parent="#faqMbaAccordion">
+                                            <div class="accordion-body faq-body">
+                                                Students can choose from major and sectorial, future-ready specializations aligned with their learning interests and career aspirations. The curriculum allows them to build expertise in emerging business domains while gaining a holistic understanding of management.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mbaFaq3" aria-expanded="false" aria-controls="mbaFaq3">
+                                                <span>What is the 5-month internship component?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mbaFaq3" class="accordion-collapse collapse" data-bs-parent="#faqMbaAccordion">
+                                            <div class="accordion-body faq-body">
+                                                The Program includes a compulsory five-month industry internship after the first year. This internship allows students to work directly with leading organizations, apply classroom learning to real business challenges, and gain valuable corporate exposure.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mbaFaq4" aria-expanded="false" aria-controls="mbaFaq4">
+                                                <span>What are the career opportunities after the MBA?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mbaFaq4" class="accordion-collapse collapse" data-bs-parent="#faqMbaAccordion">
+                                            <div class="accordion-body faq-body">
+                                                MBA graduates from Prestige University are placed in top sectors such as consulting, analytics, finance, marketing, supply chain, and entrepreneurship. The Corporate Relations &amp; Career Services Cell ensures excellent placement assistance and professional development.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Category 2: About MSc Programs -->
+                            <div class="tab-pane fade" id="faq-msc-pane" role="tabpanel" aria-labelledby="faq-msc-tab" tabindex="0">
+                                <div class="accordion faq-accordion" id="faqMscAccordion">
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mscFaq1" aria-expanded="true" aria-controls="mscFaq1">
+                                                <span>What is the M.Sc. in Data Science Program about?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mscFaq1" class="accordion-collapse collapse show" data-bs-parent="#faqMscAccordion">
+                                            <div class="accordion-body faq-body">
+                                                The M.Sc. in Data Science is a two-year postgraduate Program that blends statistics, computer science, and business analytics to help students collect, analyze, and interpret complex data. The Program prepares learners to turn raw data into actionable insights using tools such as Python, R, SQL, and machine learning frameworks.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mscFaq2" aria-expanded="false" aria-controls="mscFaq2">
+                                                <span>Who can register for this Program?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mscFaq2" class="accordion-collapse collapse" data-bs-parent="#faqMscAccordion">
+                                            <div class="accordion-body faq-body">
+                                                Applicants with a Bachelor’s degree in Computer Science, Engineering, Mathematics, Statistics, or any related discipline are eligible. Candidates with Programming knowledge or a strong quantitative background are preferred.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mscFaq3" aria-expanded="false" aria-controls="mscFaq3">
+                                                <span>What is the duration and structure of the Program?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mscFaq3" class="accordion-collapse collapse" data-bs-parent="#faqMscAccordion">
+                                            <div class="accordion-body faq-body">
+                                                The M.Sc. (Data Science) is a two-year full-time Program divided into four semesters. The curriculum includes core courses, electives, practical labs, a summer internship, and a final-year capstone or research project.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mscFaq4" aria-expanded="false" aria-controls="mscFaq4">
+                                                <span>Can students pursue research or higher studies after this Program?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mscFaq4" class="accordion-collapse collapse" data-bs-parent="#faqMscAccordion">
+                                            <div class="accordion-body faq-body">
+                                                Absolutely. The Program provides a strong foundation for doctoral studies (Ph.D.) and advanced research in Artificial Intelligence, Machine Learning, and Computational Statistics.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="accordion-item faq-card">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mscFaq5" aria-expanded="false" aria-controls="mscFaq5">
+                                                <span>What makes the M.Sc. in Data Science at PU Indore unique?</span>
+                                                <span class="faq-chevron"><i class="bi bi-chevron-down"></i></span>
+                                            </button>
+                                        </h3>
+                                        <div id="mscFaq5" class="accordion-collapse collapse" data-bs-parent="#faqMscAccordion">
+                                            <div class="accordion-body faq-body">
+                                                PU Indore M.Sc. in Data Science tailored Program designed based on student interest and emerging academic trends.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="prestige-footer pt-5 pb-4">
+        <div class="container">
+            <div class="text-center pb-4">
+                <img src="images/oldlogo.svg" alt="Prestige University" class="footer-old-logo img-fluid">
+            </div>
+            <div class="footer-bottom pt-4 text-center">
+                <p class="mb-0 footer-copy">@ 2023 Prestige University. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Rotated Apply Now Button (Right side on desktop, bottom on mobile) -->
+    <a href="#heroAdmissionsForm" class="btn floating-apply-btn" aria-label="Apply Now">
+        Apply Now
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button type="button" class="btn scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap Bundle (includes Popper for dropdowns & collapse) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
