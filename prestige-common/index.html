@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School of Management - MBA | Admissions Open 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navbar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-logo" aria-label="Prestige University Indore">
+                <img src="images/logo.svg" alt="PU Indore Logo">
+            </a>
+
+            <div class="navbar-title">
+                Admissions Open 2026
+            </div>
+
+            <div class="navbar-accreditations">
+                <img src="images/navlogo-2.png" alt="UGC and AIU Accreditations" class="accreditation-logo">
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="heroSection">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-container">
+                <!-- Left Hero Heading -->
+                <div class="hero-content">
+                    <div class="hero-title-group">
+                        <span class="hero-accent-bar" aria-hidden="true"></span>
+                        <div class="hero-headings">
+                            <h1 class="hero-subtitle">School of Management</h1>
+                            <div class="hero-mba" aria-label="MBA">MBA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Registration Card -->
+                <aside class="auth-card" aria-label="Admissions Registration">
+                    <div class="auth-card-header">
+                        <h2>Register Now</h2>
+                    </div>
+
+                    <div class="auth-tabs" role="tablist">
+                        <button type="button" class="auth-tab active" role="tab" aria-selected="true" data-tab="register">Register</button>
+                        <button type="button" class="auth-tab" role="tab" aria-selected="false" data-tab="login">Login</button>
+                    </div>
+
+                    <!-- Register Form -->
+                    <form class="auth-form active" id="registerForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Enter Name*" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Enter Email Address*" required>
+                        </div>
+
+                        <div class="form-row phone-row">
+                            <input type="text" class="country-code" value="+91" aria-label="Country Code" readonly>
+                            <input type="tel" name="phone" placeholder="Enter Mobile Number*" maxlength="10" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" name="otp" placeholder="Enter OTP" maxlength="6">
+                        </div>
+
+                        <div class="form-row two-col">
+                            <select name="state" id="stateSelect" aria-label="Select State">
+                                <option value="">Select State</option>
+                                <option value="MP">Madhya Pradesh</option>
+                                <option value="MH">Maharashtra</option>
+                                <option value="DL">Delhi</option>
+                                <option value="RJ">Rajasthan</option>
+                                <option value="UP">Uttar Pradesh</option>
+                                <option value="GJ">Gujarat</option>
+                            </select>
+                            <select name="city" id="citySelect" aria-label="Select City">
+                                <option value="">Select City</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <select name="program" required aria-label="Select Program">
+                                <option value="">Select Program*</option>
+                                <option value="mba-core">MBA (Core)</option>
+                                <option value="mba-finance">MBA (Finance &amp; FinTech)</option>
+                                <option value="mba-marketing">MBA (Marketing &amp; Analytics)</option>
+                                <option value="mba-hr">MBA (Human Resources)</option>
+                                <option value="mba-ba">MBA (Business Analytics)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" name="specialization" placeholder="Enter Specialization / Query">
+                        </div>
+
+                        <div class="form-row two-col">
+                            <input type="text" name="captcha" placeholder="Enter Captcha" aria-label="Enter Captcha">
+                            <button type="submit" class="btn-submit">Submit</button>
+                        </div>
+
+                        <p class="form-feedback" id="registerFeedback" aria-live="polite"></p>
+                    </form>
+
+                    <!-- Login Form -->
+                    <form class="auth-form" id="loginForm" novalidate>
+                        <div class="form-group">
+                            <input type="email" name="loginEmail" placeholder="Enter Email Address*" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="password" name="loginPassword" placeholder="Enter Password / OTP*" required>
+                        </div>
+
+                        <div class="form-row two-col">
+                            <button type="button" class="btn-secondary" id="forgotBtn">Forgot Password?</button>
+                            <button type="submit" class="btn-submit">Login</button>
+                        </div>
+
+                        <p class="form-feedback" id="loginFeedback" aria-live="polite"></p>
+                    </form>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section" aria-label="Key Highlights">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <p>UGC-Recognized<br>Member of AIU</p>
+                </div>
+                <div class="stat-card">
+                    <p>Industry-Integrated<br>Curriculum</p>
+                </div>
+                <div class="stat-card">
+                    <p>5-Month Extended<br>Internship</p>
+                </div>
+                <div class="stat-card">
+                    <p>100% Placement<br>Assistance</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAT 2025 & Award-Winning Campus Section -->
+        <section class="cat-campus-section" aria-label="CAT 2025 Official Member Institution and Campus">
+            <!-- Left Column: CAT 2025 Info -->
+            <div class="cat-info-panel">
+                <div class="cat-info-inner">
+                    <h2 class="cat-outline-title">CAT 2025</h2>
+                    <h3 class="cat-solid-subtitle">OFFICIAL MEMBER INSTITUTION</h3>
+                    <p class="cat-description">
+                        Prestige University, Indore &ndash; a UGC-recognized and AIU-member institution &ndash; is the first private university in Central India recognized as a CAT 2025 Member Institution, eligible to accept CAT 2025 scores for its flagship MBA program. For aspirants, this means studying in a B-school ecosystem that adheres to national benchmarks, brings together serious CAT-driven peers, and offers an industry-aligned learning pathway that can compete with top management institutes across the country.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Column: Award-Winning Step-Hill Campus -->
+            <div class="campus-showcase">
+                <img
+                    src="images/pu-gate.webp"
+                    alt="Prestige University Indore Campus Gate"
+                    class="campus-bg-image"
+                >
+
+                <div class="campus-overlay-panel">
+                    <h2 class="campus-outline-title">
+                        AWARD-WINNING<br>
+                        STEP-HILL CAMPUS
+                    </h2>
+                    <p class="campus-tagline">A globally recognized architectural landmark</p>
+
+                    <hr class="campus-divider">
+
+                    <div class="award-badge">
+                        <span class="award-org">Architizer</span>
+                        <span class="award-grade">A+</span>
+                        <span class="award-label">Award Winner</span>
+                    </div>
+
+                    <p class="campus-description">
+                        The PU campus in Indore redefines learning spaces with sustainable design, open studios, collaborative courtyards, and digital learning hubs.
+                    </p>
+                    <p class="campus-description">
+                        It embodies PU&rsquo;s progressive spirit. Here, design fosters dialogue, and curiosity meets purpose.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Distinguished Faculty Carousel Section -->
+        <section class="faculty-section" aria-label="Distinguished Faculty and Global Exposure">
+            <div class="faculty-container">
+                <h2 class="faculty-outline-title">DISTINGUISHED FACULTY AND GLOBAL EXPOSURE</h2>
+
+                <div class="faculty-carousel-wrapper">
+                    <button type="button" class="carousel-arrow carousel-prev" id="facultyPrev" aria-label="Previous faculty">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="faculty-viewport" id="facultyViewport">
+                        <div class="faculty-track" id="facultyTrack">
+                            <article class="faculty-card">
+                                <div class="faculty-photo">
+                                    <img src="images/milan.png" alt="Dr. Milan Agnihotri" loading="lazy">
+                                </div>
+                                <div class="faculty-info">
+                                    <h3>Dr. Milan Agnihotri</h3>
+                                    <p>Practitioner-in-Residence</p>
+                                    <p>Ph.D.- Sardar Patel University, Gujarat</p>
+                                </div>
+                            </article>
+
+                            <article class="faculty-card">
+                                <div class="faculty-photo">
+                                    <img src="images/dilip.png" alt="Dr. Dilip Chhajed" loading="lazy">
+                                </div>
+                                <div class="faculty-info">
+                                    <h3>Dr. Dilip Chhajed</h3>
+                                    <p>Board of Management, PU</p>
+                                    <p>Ph.D.- Purdue University, USA</p>
+                                </div>
+                            </article>
+
+                            <article class="faculty-card">
+                                <div class="faculty-photo">
+                                    <img src="images/shivrinder.png" alt="Dr. Shivrinder Pal" loading="lazy">
+                                </div>
+                                <div class="faculty-info">
+                                    <h3>Dr. Shivrinder Pal</h3>
+                                    <p>Associate Professor of Practice</p>
+                                    <p>Ph.D.- IIM, Kozhikode</p>
+                                </div>
+                            </article>
+
+                            <article class="faculty-card">
+                                <div class="faculty-photo">
+                                    <img src="images/himanshu.png" alt="Dr. Himanshu Upadhyaya" loading="lazy">
+                                </div>
+                                <div class="faculty-info">
+                                    <h3>Dr. Himanshu Upadhyaya</h3>
+                                    <p>Assistant Professor</p>
+                                    <p>Ph.D. - JNU, New Delhi</p>
+                                </div>
+                            </article>
+
+                            <article class="faculty-card">
+                                <div class="faculty-photo">
+                                    <img src="images/juhee.png" alt="Dr. Juhee Singh Verma" loading="lazy">
+                                </div>
+                                <div class="faculty-info">
+                                    <h3>Dr. Juhee Singh Verma</h3>
+                                    <p>Assistant Professor</p>
+                                    <p>Ph.D. - IIT, Indore</p>
+                                </div>
+                            </article>
+
+                            <article class="faculty-card">
+                                <div class="faculty-photo">
+                                    <img src="images/bharat.png" alt="Dr. Bharat Singh Patel" loading="lazy">
+                                </div>
+                                <div class="faculty-info">
+                                    <h3>Dr. Bharat Singh Patel</h3>
+                                    <p>Assistant Professor</p>
+                                    <p>Ph.D. - IIT, Varanasi</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <button type="button" class="carousel-arrow carousel-next" id="facultyNext" aria-label="Next faculty">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Master's at PU Indore Section -->
+        <section class="masters-section" aria-label="Master's at PU Indore">
+            <div class="masters-container">
+                <h2 class="masters-outline-title">MASTER&rsquo;S AT PU INDORE</h2>
+
+                <p class="masters-text">
+                    At PU Indore, graduate students have choice of two industry-focused master level programs for preparing for future-ready careers across two schools:
+                </p>
+
+                <div class="masters-programs">
+                    <p>MBA (School of Management) - 2-year | CAT 2025 | 5 Month Internship</p>
+                    <p>MSc (School of Computing) - 2-year | Data Science | Live Projects Learning</p>
+                </div>
+
+                <p class="masters-text">
+                    Aligned with NEP 2020, MPLO embodies the future of higher education&mdash;flexible at the undergraduate level, industry-ready at the graduate level, and globally relevant at every stage.
+                </p>
+            </div>
+        </section>
+
+        <!-- MBA - Master of Business Administration Section -->
+        <section class="mba-details-section" aria-label="MBA - Master of Business Administration">
+            <div class="mba-details-container">
+                <h2 class="mba-outline-title">MBA - MASTER OF BUSINESS ADMINISTRATION</h2>
+                <p class="mba-subtitle">
+                    2 Years Full-Time Program<br>
+                    CAT/GMAT/PU Aptitude-Test
+                </p>
+
+                <div class="mba-cards-grid">
+                    <article class="mba-card">
+                        <h3>Functional Major Specialization</h3>
+                        <ul class="mba-list">
+                            <li>Marketing</li>
+                            <li>Finance</li>
+                            <li>Human Resource</li>
+                            <li>Operation (Supply Chain)</li>
+                        </ul>
+                    </article>
+
+                    <article class="mba-card">
+                        <h3>Sectorial Minor Specialization</h3>
+                        <ul class="mba-list">
+                            <li>E-Business</li>
+                            <li>Banking &amp; Financial Analytics</li>
+                            <li>Food &amp; Agri Business</li>
+                            <li>Energy &amp; Sustainability</li>
+                        </ul>
+                    </article>
+
+                    <article class="mba-card mba-card-internship">
+                        <div>
+                            <h3>5 Month Extended Internship</h3>
+                            <ul class="mba-list">
+                                <li>Work with top corporates</li>
+                                <li>Apply classroom learning</li>
+                                <li>Build a strong professional network</li>
+                            </ul>
+                        </div>
+                        <div class="mba-card-action">
+                            <a href="#registerForm" class="btn-view-more">View More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- MSc - Master of Science in Data Science Section -->
+        <section class="msc-section" aria-label="MSc - Master of Science in Data Science">
+            <div class="msc-container">
+                <h2 class="msc-outline-title">MSc - MASTER OF SCIENCE IN DATA SCIENCE</h2>
+
+                <div class="msc-grid">
+                    <div class="msc-image-wrap">
+                        <img
+                            src="images/msc-section.png"
+                            alt="Data Science and Analytics visualization"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="msc-content">
+                        <p class="msc-description">
+                            A rigorous program preparing professionals for data scientist, AI engineer and analytics consultant roles. Students engage with real-world datasets, hands-on coding labs and industry mentors to convert insight into impact.
+                        </p>
+
+                        <ul class="msc-list">
+                            <li>2 Years Full-Time Program</li>
+                            <li>PU Aptitude Test</li>
+                            <li>Live capstone Projects Learning</li>
+                            <li>5 Month Extended Internship and Placement Assistance</li>
+                            <li>Eligibility: Bachelor&rsquo;s degree in Computer Science, Mathematics, Statistics, Engineering, or related fields.</li>
+                            <li><a href="#registerForm" class="msc-register-link">Register your interest now!</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Building With PU Section -->
+        <section class="profile-section" aria-label="Profile Building With PU">
+            <div class="profile-container">
+                <h2 class="profile-outline-title">PROFILE BUILDING WITH PU</h2>
+
+                <div class="profile-card">
+                    <div class="profile-image-wrap">
+                        <img
+                            src="images/profile-section.png"
+                            alt="Any MBA vs Right MBA"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="profile-content">
+                        <div class="profile-banner">
+                            <p>Go beyond academics &ndash; build your profile with research, internships, and mentorship at PU.</p>
+                        </div>
+
+                        <div class="profile-accordion">
+                            <div class="accordion-item">
+                                <button type="button" class="accordion-trigger" aria-expanded="false">
+                                    <span>What is Profile building?</span>
+                                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </button>
+                                <div class="accordion-panel">
+                                    <p>Profile building combines academic excellence with live industry projects, research publications, extended corporate internships, certifications, and personalized faculty mentorship.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button type="button" class="accordion-trigger" aria-expanded="false">
+                                    <span>Why is it important?</span>
+                                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </button>
+                                <div class="accordion-panel">
+                                    <p>Top recruiters and global organizations look beyond grades for problem-solving skills, practical exposure, leadership initiative, and AI-enabled domain readiness.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="profile-cta-wrap">
+                            <a href="#registerForm" class="btn-webinar">Join a Free Webinar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scholarships Section -->
+        <section class="scholarships-section" aria-label="Scholarships That Illuminate Mind">
+            <div class="scholarships-container">
+                <h2 class="scholarships-outline-title">SCHOLARSHIPS THAT ILLUMINATE MIND</h2>
+                <p class="scholarships-subtitle">
+                    This initiative provides scholarships to deserving students joining our programs, aiming to close the gap and empower the next generation of changemakers.
+                </p>
+
+                <div class="scholarships-grid">
+                    <!-- Card 1: Merit Based -->
+                    <article class="scholarship-card scholarship-light scholarship-pattern-left">
+                        <div class="scholarship-banner">
+                            <h3>MERIT BASED<br>SCHOLARSHIPS</h3>
+                        </div>
+                        <div class="scholarship-art">
+                            <svg viewBox="0 0 240 165" aria-hidden="true">
+                                <!-- Graduation Cap & Scroll -->
+                                <polygon points="24,108 68,90 112,108 68,126" fill="#23282e"/>
+                                <path d="M42 115 v18 c0 8 52 8 52 0 v-18" fill="#181c20"/>
+                                <line x1="100" y1="108" x2="100" y2="132" stroke="#d4af37" stroke-width="2.5"/>
+                                <rect x="30" y="138" width="66" height="14" rx="7" fill="#f3ead8" stroke="#c8b89b" stroke-width="1.2"/>
+                                <rect x="58" y="135" width="8" height="20" fill="#c8102e"/>
+                                <path d="M58 152 l-6 8 l6 -2 l6 2 l-2 -8" fill="#c8102e"/>
+                                <!-- Stack of Books -->
+                                <rect x="122" y="140" width="92" height="14" rx="2" fill="#e5dccb" stroke="#b9ad99" stroke-width="1"/>
+                                <rect x="126" y="126" width="84" height="14" rx="2" fill="#d9cbb3" stroke="#b1a28a" stroke-width="1"/>
+                                <rect x="124" y="112" width="88" height="14" rx="2" fill="#4f6d7a" stroke="#39515c" stroke-width="1"/>
+                                <rect x="128" y="98" width="80" height="14" rx="2" fill="#c06c50" stroke="#965039" stroke-width="1"/>
+                                <rect x="124" y="84" width="88" height="14" rx="2" fill="#d8b982" stroke="#ad8f5c" stroke-width="1"/>
+                                <rect x="128" y="70" width="80" height="14" rx="2" fill="#6d8f75" stroke="#4f6b56" stroke-width="1"/>
+                                <rect x="126" y="56" width="84" height="14" rx="2" fill="#e0b879" stroke="#b58d50" stroke-width="1"/>
+                                <rect x="130" y="42" width="76" height="14" rx="2" fill="#5b7c99" stroke="#405a72" stroke-width="1"/>
+                                <!-- Medal -->
+                                <rect x="167" y="18" width="10" height="24" fill="#c8102e"/>
+                                <circle cx="172" cy="52" r="12" fill="#f2c94c" stroke="#d4a017" stroke-width="2"/>
+                                <circle cx="172" cy="52" r="8" fill="#f7d877"/>
+                            </svg>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Need Based -->
+                    <article class="scholarship-card scholarship-light scholarship-pattern-right">
+                        <div class="scholarship-banner scholarship-banner-mid">
+                            <h3>NEED BASED<br>SCHOLARSHIPS</h3>
+                        </div>
+                        <div class="scholarship-art">
+                            <svg viewBox="0 0 240 165" aria-hidden="true">
+                                <!-- Coin Stacks -->
+                                <g fill="#c9b896" stroke="#6e6149" stroke-width="1.2">
+                                    <ellipse cx="62" cy="148" rx="22" ry="6"/>
+                                    <ellipse cx="62" cy="141" rx="22" ry="6"/>
+                                    <ellipse cx="62" cy="134" rx="22" ry="6"/>
+                                    <ellipse cx="108" cy="148" rx="22" ry="6"/>
+                                    <ellipse cx="108" cy="141" rx="22" ry="6"/>
+                                    <ellipse cx="108" cy="134" rx="22" ry="6"/>
+                                    <ellipse cx="108" cy="127" rx="22" ry="6"/>
+                                    <ellipse cx="108" cy="120" rx="22" ry="6"/>
+                                    <ellipse cx="108" cy="113" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="148" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="141" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="134" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="127" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="120" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="113" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="106" rx="22" ry="6"/>
+                                    <ellipse cx="152" cy="99" rx="22" ry="6"/>
+                                </g>
+                                <!-- Graduation Cap -->
+                                <polygon points="94,48 152,24 210,48 152,72" fill="#181c20"/>
+                                <path d="M118 58 v26 c0 10 68 10 68 0 v-26" fill="#23282e"/>
+                                <line x1="186" y1="54" x2="186" y2="112" stroke="#e2b99b" stroke-width="3"/>
+                                <polygon points="180,112 192,112 196,154 176,154" fill="#e2b99b"/>
+                            </svg>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Profile/Sports -->
+                    <article class="scholarship-card scholarship-light scholarship-pattern-right">
+                        <div class="scholarship-banner">
+                            <h3>PROFILE/SPORTS<br>SCHOLARSHIPS</h3>
+                        </div>
+                        <div class="scholarship-art">
+                            <svg viewBox="0 0 240 165" aria-hidden="true">
+                                <!-- Trophies -->
+                                <path d="M36 96 h28 l-5 32 h-18 z" fill="#d4a259"/>
+                                <rect x="42" y="128" width="16" height="18" fill="#8c6239"/>
+                                <path d="M72 82 h32 l-6 40 h-20 z" fill="#e0b46b"/>
+                                <rect x="80" y="122" width="16" height="24" fill="#704e2e"/>
+                                <!-- Soccer Ball -->
+                                <circle cx="152" cy="106" r="42" fill="#f7f7f7" stroke="#333" stroke-width="1.8"/>
+                                <polygon points="152,88 166,99 160,116 144,116 138,99" fill="#222"/>
+                                <polygon points="122,86 132,80 135,94 124,100" fill="#222"/>
+                                <polygon points="182,86 172,80 169,94 180,100" fill="#222"/>
+                                <polygon points="152,146 140,136 146,126 158,126 164,136" fill="#222"/>
+                                <!-- Graduation Cap -->
+                                <polygon points="104,42 154,22 204,42 154,62" fill="#181c20"/>
+                                <path d="M124 50 v20 c0 8 60 8 60 0 v-20" fill="#23282e"/>
+                                <line x1="192" y1="46" x2="192" y2="96" stroke="#f2b705" stroke-width="3"/>
+                            </svg>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Founders Scholarship -->
+                    <article class="scholarship-card scholarship-founders">
+                        <div class="founders-content">
+                            <svg class="founders-cap" viewBox="0 0 100 56" aria-hidden="true">
+                                <polygon points="50,4 94,22 50,40 6,22" fill="#2d3742" stroke="#536273" stroke-width="1.2"/>
+                                <path d="M24 30 v14 c0 8 52 8 52 0 v-14" fill="#1c232b"/>
+                                <line x1="16" y1="26" x2="16" y2="50" stroke="#c4ab89" stroke-width="2.2"/>
+                            </svg>
+                            <div class="founders-wreath-wrap">
+                                <svg class="founders-wreath-svg" viewBox="0 0 180 140" aria-hidden="true">
+                                    <!-- Left & Right Laurel Branches -->
+                                    <g fill="#c4ab89">
+                                        <ellipse cx="44" cy="24" rx="8" ry="3.5" transform="rotate(-35 44 24)"/>
+                                        <ellipse cx="32" cy="38" rx="9" ry="3.8" transform="rotate(-48 32 38)"/>
+                                        <ellipse cx="24" cy="55" rx="9" ry="3.8" transform="rotate(-65 24 55)"/>
+                                        <ellipse cx="21" cy="73" rx="9" ry="3.8" transform="rotate(-82 21 73)"/>
+                                        <ellipse cx="24" cy="91" rx="9" ry="3.8" transform="rotate(-100 24 91)"/>
+                                        <ellipse cx="34" cy="108" rx="9" ry="3.8" transform="rotate(-120 34 108)"/>
+                                        <ellipse cx="50" cy="121" rx="9" ry="3.8" transform="rotate(-142 50 121)"/>
+                                        <ellipse cx="69" cy="129" rx="9" ry="3.5" transform="rotate(-165 69 129)"/>
+
+                                        <ellipse cx="136" cy="24" rx="8" ry="3.5" transform="rotate(35 136 24)"/>
+                                        <ellipse cx="148" cy="38" rx="9" ry="3.8" transform="rotate(48 148 38)"/>
+                                        <ellipse cx="156" cy="55" rx="9" ry="3.8" transform="rotate(65 156 55)"/>
+                                        <ellipse cx="159" cy="73" rx="9" ry="3.8" transform="rotate(82 159 73)"/>
+                                        <ellipse cx="156" cy="91" rx="9" ry="3.8" transform="rotate(100 156 91)"/>
+                                        <ellipse cx="146" cy="108" rx="9" ry="3.8" transform="rotate(120 146 108)"/>
+                                        <ellipse cx="130" cy="121" rx="9" ry="3.8" transform="rotate(142 130 121)"/>
+                                        <ellipse cx="111" cy="129" rx="9" ry="3.5" transform="rotate(165 111 129)"/>
+                                    </g>
+                                </svg>
+                                <div class="founders-text">
+                                    <span class="founders-uni">Prestige University</span>
+                                    <strong class="founders-title">Founders<br>Scholarship</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="scholarships-cta-wrap">
+                    <a href="#registerForm" class="btn-scholarship">Enquire for Scholarship</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission Process Section -->
+        <section class="admission-section" aria-label="Admission Process">
+            <div class="admission-container">
+                <h2 class="admission-outline-title">ADMISSION PROCESS</h2>
+
+                <div class="admission-steps">
+                    <div class="admission-step">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Fill Application Form</span>
+                    </div>
+
+                    <div class="admission-step">
+                        <span class="step-number">2</span>
+                        <span class="step-label">GDPI Round with Faculty</span>
+                    </div>
+
+                    <div class="admission-step">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Provisional Offer &amp; Director PI</span>
+                    </div>
+
+                    <div class="admission-step">
+                        <span class="step-number">4</span>
+                        <span class="step-label">Final Merit List</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimum Eligibility Section -->
+        <section class="eligibility-section" aria-label="Minimum Eligibility">
+            <div class="eligibility-container">
+                <h2 class="eligibility-outline-title">MINIMUM ELIGIBILITY</h2>
+                <p class="eligibility-text">
+                    A bachelor&rsquo;s degree in any discipline from a UGC-recognized university/institution with a minimum score of 55% in aggregate (or equivalent CGPA/CPI) and a minimum of 60% in 10th and 12th standards.<br>
+                    Accepted Entrance Test Scores &ndash; CAT / MAT / XAT / CMAT / GMAT / ATMA / GRE / PU-Aptitude Test
+                </p>
+            </div>
+        </section>
+
+        <!-- Industry Collaborations Autoscroll Carousel Section -->
+        <section class="collaborations-section" aria-label="Industry Collaborations">
+            <h2 class="collaborations-outline-title">INDUSTRY COLLABORATIONS</h2>
+
+            <div class="collab-marquee">
+                <div class="collab-track">
+                    <!-- Set 1 -->
+                    <div class="collab-card">
+                        <svg viewBox="0 0 140 110" aria-label="Nestle">
+                            <g fill="none" stroke="#6d5a48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M35 55 Q70 72 105 55 Q95 66 70 68 Q45 66 35 55 Z"/>
+                                <path d="M48 54 Q52 34 62 32 Q66 42 60 54"/>
+                                <path d="M88 54 Q92 30 78 24 Q72 34 78 54"/>
+                                <circle cx="67" cy="48" r="4"/>
+                                <circle cx="75" cy="49" r="4"/>
+                            </g>
+                            <text x="70" y="92" text-anchor="middle" font-size="22" font-weight="700" fill="#6d5a48" font-family="Arial, sans-serif">Nestlé</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card collab-card-wide">
+                        <svg viewBox="0 0 190 90" aria-label="Godrej">
+                            <defs>
+                                <linearGradient id="godrejGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#6cc24a"/>
+                                    <stop offset="50%" stop-color="#1b75bc"/>
+                                    <stop offset="100%" stop-color="#d81b60"/>
+                                </linearGradient>
+                            </defs>
+                            <text x="95" y="56" text-anchor="middle" font-size="38" font-weight="700" font-style="italic" fill="url(#godrejGrad)" font-family="Georgia, serif">Godrej</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card">
+                        <svg viewBox="0 0 170 110" aria-label="Aditya Birla Group">
+                            <rect x="25" y="14" width="120" height="64" fill="#d9532f"/>
+                            <polygon points="25,14 85,78 25,78" fill="#a82024"/>
+                            <polygon points="145,14 85,78 145,78" fill="#b8292b"/>
+                            <polygon points="60,14 85,78 110,14" fill="#f7b731"/>
+                            <path d="M55 78 A30 30 0 0 1 115 78 Z" fill="#e67e22"/>
+                            <text x="85" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9b1c20" font-family="Arial, sans-serif">ADITYA BIRLA GROUP</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card collab-card-wide">
+                        <svg viewBox="0 0 230 90" aria-label="naukri">
+                            <circle cx="48" cy="45" r="24" fill="#4a74b8"/>
+                            <circle cx="48" cy="33" r="4.5" fill="#ffffff"/>
+                            <path d="M40 44 L54 36 L47 46 L55 56 L40 48 Z" fill="#ffffff"/>
+                            <text x="145" y="55" text-anchor="middle" font-size="34" font-weight="700" fill="#4a74b8" font-family="Arial, sans-serif">naukri</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card collab-card-wide">
+                        <svg viewBox="0 0 240 90" aria-label="ICICI Bank">
+                            <circle cx="44" cy="45" r="20" fill="#f37021"/>
+                            <path d="M44 31 c-4 4-6 10-4 17 c2 6 6 9 6 9 s-2-7 0-14 c2-6 5-9 5-9 z" fill="#ffffff"/>
+                            <text x="148" y="54" text-anchor="middle" font-size="27" font-weight="700" font-style="italic" fill="#0d4a82" font-family="Arial, sans-serif">ICICI Bank</text>
+                        </svg>
+                    </div>
+
+                    <!-- Set 2 (duplicate for seamless infinite autoscroll) -->
+                    <div class="collab-card" aria-hidden="true">
+                        <svg viewBox="0 0 140 110">
+                            <g fill="none" stroke="#6d5a48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M35 55 Q70 72 105 55 Q95 66 70 68 Q45 66 35 55 Z"/>
+                                <path d="M48 54 Q52 34 62 32 Q66 42 60 54"/>
+                                <path d="M88 54 Q92 30 78 24 Q72 34 78 54"/>
+                                <circle cx="67" cy="48" r="4"/>
+                                <circle cx="75" cy="49" r="4"/>
+                            </g>
+                            <text x="70" y="92" text-anchor="middle" font-size="22" font-weight="700" fill="#6d5a48" font-family="Arial, sans-serif">Nestlé</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card collab-card-wide" aria-hidden="true">
+                        <svg viewBox="0 0 190 90">
+                            <text x="95" y="56" text-anchor="middle" font-size="38" font-weight="700" font-style="italic" fill="url(#godrejGrad)" font-family="Georgia, serif">Godrej</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card" aria-hidden="true">
+                        <svg viewBox="0 0 170 110">
+                            <rect x="25" y="14" width="120" height="64" fill="#d9532f"/>
+                            <polygon points="25,14 85,78 25,78" fill="#a82024"/>
+                            <polygon points="145,14 85,78 145,78" fill="#b8292b"/>
+                            <polygon points="60,14 85,78 110,14" fill="#f7b731"/>
+                            <path d="M55 78 A30 30 0 0 1 115 78 Z" fill="#e67e22"/>
+                            <text x="85" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9b1c20" font-family="Arial, sans-serif">ADITYA BIRLA GROUP</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card collab-card-wide" aria-hidden="true">
+                        <svg viewBox="0 0 230 90">
+                            <circle cx="48" cy="45" r="24" fill="#4a74b8"/>
+                            <circle cx="48" cy="33" r="4.5" fill="#ffffff"/>
+                            <path d="M40 44 L54 36 L47 46 L55 56 L40 48 Z" fill="#ffffff"/>
+                            <text x="145" y="55" text-anchor="middle" font-size="34" font-weight="700" fill="#4a74b8" font-family="Arial, sans-serif">naukri</text>
+                        </svg>
+                    </div>
+
+                    <div class="collab-card collab-card-wide" aria-hidden="true">
+                        <svg viewBox="0 0 240 90">
+                            <circle cx="44" cy="45" r="20" fill="#f37021"/>
+                            <path d="M44 31 c-4 4-6 10-4 17 c2 6 6 9 6 9 s-2-7 0-14 c2-6 5-9 5-9 z" fill="#ffffff"/>
+                            <text x="148" y="54" text-anchor="middle" font-size="27" font-weight="700" font-style="italic" fill="#0d4a82" font-family="Arial, sans-serif">ICICI Bank</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Life at PU Carousel Section -->
+        <section class="life-section" aria-label="Life at PU">
+            <h2 class="life-outline-title">LIFE AT PU</h2>
+
+            <div class="life-carousel-wrapper">
+                <button type="button" class="life-arrow life-prev" id="lifePrev" aria-label="Previous campus life photo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <div class="life-viewport" id="lifeViewport">
+                    <div class="life-track" id="lifeTrack">
+                        <article class="life-card">
+                            <img src="images/pu-gate.webp" alt="Prestige University Indore Campus Gate" loading="lazy">
+                        </article>
+                        <article class="life-card">
+                            <img src="images/pu-library.jpg" alt="Prestige University Academic Library and Resources" loading="lazy">
+                        </article>
+                        <article class="life-card">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80" alt="Interactive classroom session" loading="lazy">
+                        </article>
+                        <article class="life-card">
+                            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80" alt="Student clubs and teamwork" loading="lazy">
+                        </article>
+                        <article class="life-card">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="Group study and discussions" loading="lazy">
+                        </article>
+                        <article class="life-card">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Learning hubs and workshops" loading="lazy">
+                        </article>
+                    </div>
+                </div>
+
+                <button type="button" class="life-arrow life-next" id="lifeNext" aria-label="Next campus life photo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- State-of-the-Art Campus Carousel Section -->
+        <section class="state-campus-section" aria-label="State-of-the-Art Campus">
+            <h2 class="state-campus-outline-title">STATE-OF-THE-ART-CAMPUS</h2>
+
+            <div class="state-campus-carousel-wrapper">
+                <button type="button" class="life-arrow life-prev" id="campusPrev" aria-label="Previous campus photo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <div class="state-campus-viewport">
+                    <div class="state-campus-track" id="campusTrack">
+                        <article class="state-campus-card">
+                            <img src="images/state-of-art-1.png" alt="State-of-the-art campus view 1" loading="lazy">
+                        </article>
+                        <article class="state-campus-card">
+                            <img src="images/state-of-art-2.png" alt="State-of-the-art campus view 2" loading="lazy">
+                        </article>
+                        <article class="state-campus-card">
+                            <img src="images/state-of-art-3.png" alt="State-of-the-art campus view 3" loading="lazy">
+                        </article>
+                        <article class="state-campus-card">
+                            <img src="images/state-of-art-4.png" alt="State-of-the-art campus view 4" loading="lazy">
+                        </article>
+                    </div>
+                </div>
+
+                <button type="button" class="life-arrow life-next" id="campusNext" aria-label="Next campus photo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions Section -->
+        <section class="faq-section" aria-label="Frequently Asked Questions">
+            <h2 class="faq-outline-title">FREQUENTLY ASKED QUESTIONS</h2>
+
+            <div class="faq-list">
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Learning Approach And Academic Philosophy</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>Prestige University follows an NEP 2020-aligned, industry-integrated curriculum blending classroom theory with live projects, case studies, open studios, and faculty mentorship.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Admission Criteria &amp; Attributes</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>Prestige University seeks students from diversified backgrounds who demonstrate three core attributes: Leadership Potential, Analytical Aptitude, and Academic Capacity.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Admission, Eligibility, &amp; Pathways</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p><strong>For MBA Programs:</strong> A bachelor&rsquo;s degree in any discipline from a UGC-recognized university/institution with at least 55% aggregate (or equivalent CGPA/CPI), minimum 60% in 10th and 12th standards, and valid scores in CAT / MAT / XAT / CMAT / GMAT / ATMA / GRE / PU-Aptitude Test.<br><strong>For IMP Programs:</strong> A minimum of 60% in 10th and 12th grades (Higher Secondary School Certificate or equivalent from State Boards, CBSE, or CISCE).</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Step-by-Step Admission Procedure &amp; Application Requirements</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p><strong>Step 1 &ndash; Fill the Application Form:</strong> Complete the online application with accurate personal, academic, and contact details, along with academic transcripts/mark sheets, a 1-page Essay on why you are seeking an MBA at Prestige University, a 2-minute Short Video on a topic of passion, one Letter of Recommendation, and entrance test scores (CAT / XAT / GMAT / GRE / MAT / CMAT / ATMA).<br><strong>Step 2 &ndash; GDPI Round with Faculty:</strong> Eligible candidates are invited for Group Discussion and Personal Interview to assess communication, analytical thinking, and teamwork.<br><strong>Step 3 &ndash; Provisional Offer Letter (POL):</strong> Successful GDPI candidates receive a Provisional Offer Letter.<br><strong>Step 4 &ndash; Personal Interview with the Director:</strong> A one-on-one interview assessing motivation, goals, and fit with PU&rsquo;s vision.<br><strong>Step 5 &ndash; Final Merit List:</strong> Based on overall performance across all stages, the Final Merit List is released for admission.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Reapplication &amp; Rolling Admissions</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>Admissions for the MBA programs at PU are competitive with limited seats. Applications are reviewed on a rolling basis up until the application deadline, so early submission is recommended. Candidates who were not selected are encouraged to reapply for the next academic year by demonstrating career progress, academic preparation, and growth in their essay.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>MBA Program</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>The 2-year full-time MBA offers Functional Major Specializations (Marketing, Finance, HR, Operations) and Sectorial Minor Specializations (E-Business, Banking &amp; Financial Analytics, Food &amp; Agri Business, Energy &amp; Sustainability) with a 5-month extended internship.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>MSc Program</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>The 2-year full-time MSc in Data Science prepares students for Data Scientist, AI Engineer, and Analytics Consultant roles through real-world datasets, coding labs, live capstone projects, and a 5-month internship.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Programs, Learning &amp; Experience</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>Students learn in the Architizer A+ Award-winning Step-Hill campus featuring collaborative courtyards, digital learning hubs, distinguished global faculty, and dedicated profile-building support.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item faq-item">
+                    <button type="button" class="accordion-trigger faq-trigger" aria-expanded="false">
+                        <span>Placement Assistance</span>
+                        <svg class="accordion-chevron faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-panel faq-panel">
+                        <p>Prestige University provides 100% placement assistance, supported by corporate collaborations, mock interviews, resume workshops, and a 5-month extended internship pipeline.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <img src="images/oldlogo.svg" alt="Prestige University" class="footer-logo">
+                <h3 class="footer-heading">Locate Us</h3>
+                <address class="footer-address">
+                    Prestige University, Survey No.203,<br>
+                    Ringnodiya, Ujjain-Indore Road,<br>
+                    Indore-453551, Madhya Pradesh, India
+                </address>
+            </div>
+
+            <div class="footer-right">
+                <h3 class="footer-heading">Let&rsquo;s Connect</h3>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook" title="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2C6.48 2 2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12c0-5.52-4.48-10-10-10z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" title="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.5 18H6v-8h2.5v8zM7.25 8.85a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9zM18 18h-2.5v-4.2c0-1-.02-2.3-1.4-2.3-1.4 0-1.61 1.1-1.61 2.23V18H10v-8h2.4v1.1h.03c.33-.63 1.15-1.3 2.37-1.3 2.54 0 3.2 1.67 3.2 3.85V18z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube" title="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.26 5 12 5 12 5s-6.26 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.74 19 12 19 12 19s6.26 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81zM10 15V9l5.2 3-5.2 3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+    </footer>
+
+    <!-- Sticky Right Floating Action Buttons -->
+    <div class="sticky-right-actions" id="stickyActions" aria-label="Quick Contact Actions">
+        <a href="tel:+917314013333" class="sticky-btn sticky-call" aria-label="Call Admissions" title="Call Admissions">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+                <path d="M15.5 3.5a5 5 0 0 1 5 5M15.5 6.5a2 2 0 0 1 2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+        </a>
+
+        <a href="https://wa.me/917314013333" target="_blank" rel="noopener noreferrer" class="sticky-btn sticky-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+            </svg>
+        </a>
+
+        <button type="button" class="sticky-btn sticky-scroll-top" id="scrollTopBtn" aria-label="Scroll to top" title="Scroll to top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
