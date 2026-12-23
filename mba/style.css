@@ -829,12 +829,23 @@ body {
     position: fixed;
     right: 14px;
     top: 50%;
-    transform: translateY(-50%);
+    transform: translate(20px, -50%);
     z-index: 100;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 12px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+
+.sticky-right-actions.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate(0, -50%);
 }
 
 .sticky-btn {
@@ -867,6 +878,13 @@ body {
 .sticky-whatsapp {
     background-color: #25d366;
     color: #ffffff;
+}
+
+.sticky-scroll-top {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
 }
 
 .sticky-assistant {

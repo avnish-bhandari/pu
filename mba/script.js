@@ -168,4 +168,23 @@ document.addEventListener("DOMContentLoaded", () => {
             trigger.setAttribute("aria-expanded", String(isOpen));
         });
     });
+
+    // Show sticky right actions on scroll & scroll-to-top button
+    const stickyActions = document.getElementById("stickyActions");
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+    if (stickyActions) {
+        const toggleStickyActions = () => {
+            stickyActions.classList.toggle("visible", window.scrollY > 300);
+        };
+
+        window.addEventListener("scroll", toggleStickyActions, { passive: true });
+        toggleStickyActions();
+    }
+
+    if (scrollTopBtn) {
+        scrollTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
 });
