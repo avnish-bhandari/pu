@@ -97,67 +97,112 @@ document.addEventListener("DOMContentLoaded", () => {
         loginFeedback.textContent = "Logging in...";
     });
 
-    // Reusable horizontal card carousel initializer
-    const initCarousel = ({ trackId, prevId, nextId, cardSelector, getVisibleCount }) => {
+    // Reusable infinite horizontal card carousel initializer
+    const initCarousel = ({ trackId, prevId, nextId, cardSelector }) => {
         const track = document.getElementById(trackId);
         const prevBtn = document.getElementById(prevId);
         const nextBtn = document.getElementById(nextId);
 
         if (!track || !prevBtn || !nextBtn) return;
 
-        let index = 0;
+        const originalCards = Array.from(track.querySelectorAll(cardSelector));
+        const originalCount = originalCards.length;
+        if (!originalCount) return;
 
-        const update = () => {
-            const cards = track.querySelectorAll(cardSelector);
-            if (!cards.length) return;
+        const cloneCount = originalCount;
+        const prependFragment = document.createDocumentFragment();
+        const appendFragment = document.createDocumentFragment();
 
-            const maxIndex = Math.max(0, cards.length - getVisibleCount());
-            index = Math.min(Math.max(index, 0), maxIndex);
+        originalCards.forEach((card) => {
+            const beforeClone = card.cloneNode(true);
+            beforeClone.classList.add("carousel-clone");
+            beforeClone.setAttribute("aria-hidden", "true");
+            prependFragment.appendChild(beforeClone);
 
-            const cardWidth = cards[0].getBoundingClientRect().width;
+            const afterClone = card.cloneNode(true);
+            afterClone.classList.add("carousel-clone");
+            afterClone.setAttribute("aria-hidden", "true");
+            appendFragment.appendChild(afterClone);
+        });
+
+        track.prepend(prependFragment);
+        track.append(appendFragment);
+
+        let index = cloneCount;
+
+        const setPosition = (withTransition) => {
+            const firstCard = track.querySelector(cardSelector);
+            if (!firstCard) return;
+
+            const cardWidth = firstCard.getBoundingClientRect().width;
             const gap = parseFloat(getComputedStyle(track).gap) || 16;
+
+            track.style.transition = withTransition ? "" : "none";
             track.style.transform = `translateX(-${index * (cardWidth + gap)}px)`;
+
+            if (!withTransition) {
+                track.offsetWidth; // Force reflow so subsequent transitions animate cleanly
+            }
         };
 
+        const normalizeIndex = () => {
+            if (index >= cloneCount + originalCount) {
+                index -= originalCount;
+                setPosition(false);
+            } else if (index < cloneCount) {
+                index += originalCount;
+                setPosition(false);
+            }
+        };
+
+        setPosition(false);
+
         prevBtn.addEventListener("click", () => {
-            const cards = track.querySelectorAll(cardSelector);
-            const maxIndex = Math.max(0, cards.length - getVisibleCount());
-            index = index > 0 ? index - 1 : maxIndex;
-            update();
+            if (index < cloneCount) {
+                index += originalCount;
+                setPosition(false);
+            }
+            index -= 1;
+            setPosition(true);
         });
 
         nextBtn.addEventListener("click", () => {
-            const cards = track.querySelectorAll(cardSelector);
-            const maxIndex = Math.max(0, cards.length - getVisibleCount());
-            index = index < maxIndex ? index + 1 : 0;
-            update();
+            if (index >= cloneCount + originalCount) {
+                index -= originalCount;
+                setPosition(false);
+            }
+            index += 1;
+            setPosition(true);
         });
 
-        window.addEventListener("resize", update);
+        track.addEventListener("transitionend", (e) => {
+            if (e.target === track && e.propertyName === "transform") {
+                normalizeIndex();
+            }
+        });
+
+        window.addEventListener("resize", () => setPosition(false));
     };
 
     initCarousel({
         trackId: "facultyTrack",
         prevId: "facultyPrev",
         nextId: "facultyNext",
-        cardSelector: ".faculty-card",
-        getVisibleCount: () => (window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 3 : 6)
+        cardSelector: ".faculty-card"
     });
 
     initCarousel({
         trackId: "lifeTrack",
         prevId: "lifePrev",
         nextId: "lifeNext",
-        cardSelector: ".life-card",
-        getVisibleCount: () => (window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 4)
+        cardSelector: ".life-card"
     });
 
     initCarousel({
         trackId: "campusTrack",
         prevId: "campusPrev",
         nextId: "campusNext",
-        cardSelector: ".state-campus-card",
-        getVisibleCount: () => (window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 3)
+        cardSelector: ".state-campus-card"
     });
 
     // Profile building accordion

@@ -97,43 +97,132 @@ document.addEventListener("DOMContentLoaded", () => {
         loginFeedback.textContent = "Logging in...";
     });
 
-    // Reusable horizontal card carousel initializer
-    const initCarousel = ({ trackId, prevId, nextId, cardSelector, getVisibleCount }) => {
+    // Reusable seamless infinite horizontal card carousel initializer
+    const initCarousel = ({ trackId, prevId, nextId, cardSelector, autoInterval = 3000 }) => {
         const track = document.getElementById(trackId);
         const prevBtn = document.getElementById(prevId);
         const nextBtn = document.getElementById(nextId);
 
         if (!track || !prevBtn || !nextBtn) return;
 
-        let index = 0;
+        const originalCards = Array.from(track.querySelectorAll(cardSelector));
+        const originalCount = originalCards.length;
+        if (originalCount === 0) return;
 
-        const update = () => {
-            const cards = track.querySelectorAll(cardSelector);
-            if (!cards.length) return;
+        const cloneCount = originalCount;
 
-            const maxIndex = Math.max(0, cards.length - getVisibleCount());
-            index = Math.min(Math.max(index, 0), maxIndex);
+        // Prepend clones of the end and append clones of the start for seamless wrapping
+        const headFragment = document.createDocumentFragment();
+        const tailFragment = document.createDocumentFragment();
 
-            const cardWidth = cards[0].getBoundingClientRect().width;
+        originalCards.forEach((card) => {
+            const tailClone = card.cloneNode(true);
+            tailClone.setAttribute("aria-hidden", "true");
+            tailFragment.appendChild(tailClone);
+
+            const headClone = card.cloneNode(true);
+            headClone.setAttribute("aria-hidden", "true");
+            headFragment.appendChild(headClone);
+        });
+
+        track.insertBefore(headFragment, track.firstChild);
+        track.appendChild(tailFragment);
+
+        let index = cloneCount;
+        let isTransitioning = false;
+        let autoTimer = null;
+
+        const getStepSize = () => {
+            const firstCard = track.querySelector(cardSelector);
+            if (!firstCard) return 0;
+            const cardWidth = firstCard.getBoundingClientRect().width;
             const gap = parseFloat(getComputedStyle(track).gap) || 16;
-            track.style.transform = `translateX(-${index * (cardWidth + gap)}px)`;
+            return cardWidth + gap;
         };
 
+        const applyTransform = (animate = true) => {
+            const step = getStepSize();
+            if (!animate) {
+                track.style.transition = "none";
+            }
+            track.style.transform = `translateX(-${index * step}px)`;
+            if (!animate) {
+                track.offsetHeight; // force reflow before restoring transition
+                track.style.transition = "";
+            }
+        };
+
+        const normalizeIndex = () => {
+            if (index >= cloneCount + originalCount) {
+                index -= originalCount;
+                applyTransform(false);
+            } else if (index < cloneCount) {
+                index += originalCount;
+                applyTransform(false);
+            }
+            isTransitioning = false;
+        };
+
+        const moveBy = (delta) => {
+            if (isTransitioning) {
+                normalizeIndex();
+            }
+            isTransitioning = true;
+            index += delta;
+            applyTransform(true);
+        };
+
+        track.addEventListener("transitionend", (e) => {
+            if (e.target === track && e.propertyName === "transform") {
+                normalizeIndex();
+            }
+        });
+
         prevBtn.addEventListener("click", () => {
-            const cards = track.querySelectorAll(cardSelector);
-            const maxIndex = Math.max(0, cards.length - getVisibleCount());
-            index = index > 0 ? index - 1 : maxIndex;
-            update();
+            moveBy(-1);
+            restartAutoScroll();
         });
 
         nextBtn.addEventListener("click", () => {
-            const cards = track.querySelectorAll(cardSelector);
-            const maxIndex = Math.max(0, cards.length - getVisibleCount());
-            index = index < maxIndex ? index + 1 : 0;
-            update();
+            moveBy(1);
+            restartAutoScroll();
         });
 
-        window.addEventListener("resize", update);
+        const stopAutoScroll = () => {
+            if (autoTimer) {
+                clearInterval(autoTimer);
+                autoTimer = null;
+            }
+        };
+
+        const startAutoScroll = () => {
+            stopAutoScroll();
+            if (autoInterval > 0) {
+                autoTimer = setInterval(() => {
+                    if (!document.hidden) {
+                        moveBy(1);
+                    }
+                }, autoInterval);
+            }
+        };
+
+        const restartAutoScroll = () => {
+            startAutoScroll();
+        };
+
+        const wrapper = track.parentElement?.parentElement || track.parentElement;
+        if (wrapper) {
+            wrapper.addEventListener("mouseenter", stopAutoScroll);
+            wrapper.addEventListener("mouseleave", startAutoScroll);
+            wrapper.addEventListener("focusin", stopAutoScroll);
+            wrapper.addEventListener("focusout", startAutoScroll);
+        }
+
+        window.addEventListener("resize", () => applyTransform(false));
+
+        // Position at first real card on load
+        applyTransform(false);
+        startAutoScroll();
     };
 
     initCarousel({
@@ -141,7 +230,7 @@ document.addEventListener("DOMContentLoaded", () => {
         prevId: "facultyPrev",
         nextId: "facultyNext",
         cardSelector: ".faculty-card",
-        getVisibleCount: () => (window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 3 : 6)
+        autoInterval: 3000
     });
 
     initCarousel({
@@ -149,7 +238,7 @@ document.addEventListener("DOMContentLoaded", () => {
         prevId: "lifePrev",
         nextId: "lifeNext",
         cardSelector: ".life-card",
-        getVisibleCount: () => (window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 4)
+        autoInterval: 3200
     });
 
     initCarousel({
@@ -157,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
         prevId: "campusPrev",
         nextId: "campusNext",
         cardSelector: ".state-campus-card",
-        getVisibleCount: () => (window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 3)
+        autoInterval: 3500
     });
 
     // Profile building accordion
