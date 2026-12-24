@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIDA | National Integrated Discovery Assessment – Prestige University</title>
+    <meta name="description" content="NIDA is a 135-minute aptitude and admission test for integrated master's (UG+PG) degree programs after Class 12 at Prestige University, with a personalized Career DNA Profile.">
+
+    <!-- Google Fonts: Noto Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand-logos" aria-label="Prestige University NIDA Home">
+                <img src="images/logo.svg" alt="Prestige University Emblem" class="logo-primary" width="52" height="45">
+                <span class="brand-divider" aria-hidden="true"></span>
+                <img src="images/navlogo-2.png" alt="UGC and Association of Indian Universities" class="logo-secondary" width="110" height="42">
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About NIDA</a></li>
+                    <li><a href="#career-dna" class="nav-link">Career DNA</a></li>
+                    <li><a href="#format" class="nav-link">Test Format</a></li>
+                    <li><a href="#eligibility" class="nav-link">Eligibility &amp; Rounds</a></li>
+                    <li><a href="#faqs" class="nav-link">FAQs</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#enquiry-form-section" class="btn btn-primary btn-sm header-cta js-scroll-enquiry">Register Now</a>
+                <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+                    <i class="bi bi-list" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-grid">
+                <!-- Left Column (~60%) -->
+                <div class="hero-content">
+                    <p class="hero-eyebrow">NIDA | National Integrated Discovery Assessment</p>
+                    <h1 class="hero-title">What after 12th?</h1>
+                    <p class="hero-subtitle">Aptitude and admission test for integrated master’s programs</p>
+                    <p class="hero-description">
+                        Test your aptitude. Discover your possibilities. NIDA is a 135-minute aptitude and admission test for integrated master’s (UG+PG) degree programs after Class 12. Combining an IPMAT-style aptitude assessment with a personalized Career DNA Profile, NIDA helps you assess your abilities, discover your strengths and explore academic and career pathways suited to you.
+                    </p>
+
+                    <div class="hero-highlights" aria-label="Assessment key highlights">
+                        <span class="highlight-chip"><i class="bi bi-mortarboard" aria-hidden="true"></i> All streams welcome</span>
+                        <span class="highlight-chip"><i class="bi bi-clock" aria-hidden="true"></i> 135 minutes</span>
+                        <span class="highlight-chip highlight-fee"><i class="bi bi-currency-rupee" aria-hidden="true"></i> ₹500 per attempt</span>
+                        <span class="highlight-chip"><i class="bi bi-person-badge" aria-hidden="true"></i> Personalized Career DNA Profile</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#enquiry-form-section" class="btn btn-light js-scroll-enquiry">Register for NIDA</a>
+                        <a href="#format" class="btn btn-outline-light">Check the Test Format</a>
+                    </div>
+                </div>
+
+                <!-- Right Column (~40%): Enquiry Form -->
+                <div class="hero-form-wrap" id="enquiry-form-section">
+                    <div class="enquiry-card">
+                        <h2 class="enquiry-title">Enquire Now</h2>
+                        <p class="enquiry-subtitle">Have questions about NIDA or integrated master’s admissions? Request details below.</p>
+
+                        <form id="nidaEnquiryForm" class="enquiry-form" novalidate>
+                            <div class="form-group">
+                                <label for="fullName" class="form-label">Full Name <span class="required" aria-hidden="true">*</span></label>
+                                <input type="text" id="fullName" name="fullName" class="form-control" placeholder="Enter your full name" required autocomplete="name">
+                                <span class="field-error" id="fullNameError" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="emailAddress" class="form-label">Email Address <span class="required" aria-hidden="true">*</span></label>
+                                <input type="email" id="emailAddress" name="emailAddress" class="form-control" placeholder="you@example.com" required autocomplete="email">
+                                <span class="field-error" id="emailAddressError" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mobileNumber" class="form-label">Mobile Number <span class="required" aria-hidden="true">*</span></label>
+                                <input type="tel" id="mobileNumber" name="mobileNumber" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required autocomplete="tel">
+                                <span class="field-error" id="mobileNumberError" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="classStream" class="form-label">Class 12 Stream <span class="required" aria-hidden="true">*</span></label>
+                                    <select id="classStream" name="classStream" class="form-control" required>
+                                        <option value="">Select stream</option>
+                                        <option value="Science">Science</option>
+                                        <option value="Commerce">Commerce</option>
+                                        <option value="Humanities">Humanities</option>
+                                    </select>
+                                    <span class="field-error" id="classStreamError" aria-live="polite"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="stateSelect" class="form-label">State <span class="required" aria-hidden="true">*</span></label>
+                                    <select id="stateSelect" name="stateSelect" class="form-control" required>
+                                        <option value="">Select state</option>
+                                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                        <option value="Maharashtra">Maharashtra</option>
+                                        <option value="Delhi">Delhi</option>
+                                        <option value="Gujarat">Gujarat</option>
+                                        <option value="Rajasthan">Rajasthan</option>
+                                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                        <option value="Karnataka">Karnataka</option>
+                                        <option value="Tamil Nadu">Tamil Nadu</option>
+                                        <option value="West Bengal">West Bengal</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <span class="field-error" id="stateSelectError" aria-live="polite"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group form-consent">
+                                <label class="checkbox-label" for="consentCheck">
+                                    <input type="checkbox" id="consentCheck" name="consentCheck" required>
+                                    <span>I agree to receive NIDA assessment and admission information from Prestige University.</span>
+                                </label>
+                                <span class="field-error" id="consentCheckError" aria-live="polite"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">Get NIDA Details</button>
+
+                            <div id="formStatusMessage" class="form-status" role="status" aria-live="polite" hidden></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NIDA Highlights Strip -->
+        <section class="highlights-strip" aria-label="NIDA at a glance">
+            <div class="container">
+                <div class="strip-grid">
+                    <div class="strip-item">
+                        <span class="strip-value">135 minutes</span>
+                        <span class="strip-label">Duration</span>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-value">4 Sections</span>
+                        <span class="strip-label">110 Questions</span>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-value">All Streams</span>
+                        <span class="strip-label">Open to Class 12</span>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-value">₹500</span>
+                        <span class="strip-label">Fee per attempt</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About NIDA & Benefits -->
+        <section class="section section-white" id="about">
+            <div class="container split-layout">
+                <div class="split-media">
+                    <img src="images/nida-eligibility.jpg" alt="Graduating university students celebrating" class="split-img" loading="lazy" width="800" height="533">
+                </div>
+                <div class="split-content">
+                    <p class="section-eyebrow">About NIDA</p>
+                    <h2 class="section-title">Discover where your potential could take you</h2>
+                    <p class="section-lead">
+                        What after Class 12? An integrated master’s? A career in business, economics, data science or technology? Whether you are preparing for IPMAT, have missed applying for it, or are simply exploring your options after Class 12, NIDA is a great place to start.
+                    </p>
+                    <ul class="benefit-list">
+                        <li>
+                            <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>IPMAT-style aptitude assessment:</strong> Assesses core quantitative aptitude, logical reasoning and verbal ability.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Personalized Career DNA Profile:</strong> Helps you understand your strengths and explore academic and career pathways suited to you.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Printed report delivered home:</strong> Every test taker receives a printed result report at home along with their Career DNA report.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                            <div>
+                                <strong>Application included:</strong> The ₹500 test fee covers one attempt and includes your application to Prestige University.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career DNA Profile -->
+        <section class="section section-grey" id="career-dna">
+            <div class="container">
+                <div class="dna-header-grid">
+                    <div>
+                        <p class="section-eyebrow">Career DNA Profile</p>
+                        <h2 class="section-title">Your Career DNA report</h2>
+                        <p class="section-lead">
+                            The last 15 minutes are a situational judgement test. You are given tricky, high-stakes scenarios and choose how you would react. It is not marked right or wrong. It builds a personal report that maps your approach to four working styles.
+                        </p>
+                    </div>
+                    <div class="dna-media">
+                        <img src="images/nida-careerdna.jpg" alt="Student sketching and planning career pathways" class="dna-img" loading="lazy" width="800" height="533">
+                    </div>
+                </div>
+
+                <div class="dna-grid">
+                    <article class="dna-item">
+                        <div class="dna-icon"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
+                        <span class="dna-role">Founder</span>
+                        <h3 class="dna-name">The Risk-Taker</h3>
+                        <p class="dna-desc">High agency and high risk tolerance. You break traditional rules to build something new.</p>
+                    </article>
+
+                    <article class="dna-item">
+                        <div class="dna-icon"><i class="bi bi-compass" aria-hidden="true"></i></div>
+                        <span class="dna-role">Product Manager</span>
+                        <h3 class="dna-name">The Big-Picture Generalist</h3>
+                        <p class="dna-desc">You look for integration and balance, and solve problems across functions.</p>
+                    </article>
+
+                    <article class="dna-item">
+                        <div class="dna-icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
+                        <span class="dna-role">Operator</span>
+                        <h3 class="dna-name">The Architect</h3>
+                        <p class="dna-desc">You rely on data, systems and efficiency, and you manage risk carefully.</p>
+                    </article>
+
+                    <article class="dna-item">
+                        <div class="dna-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
+                        <span class="dna-role">Marketer</span>
+                        <h3 class="dna-name">The People's Guy</h3>
+                        <p class="dna-desc">You understand human psychology, persuade well and build networks.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Test Format -->
+        <section class="section section-white" id="format">
+            <div class="container">
+                <div class="section-header-narrow">
+                    <p class="section-eyebrow">Examination Structure</p>
+                    <h2 class="section-title">The test format</h2>
+                    <p class="section-lead">
+                        NIDA follows the structure and sectional timing of IPMAT Indore. Sections are timed strictly and you cannot move between them. The quantitative sections do not use calculus, matrices, trigonometry or permutations and combinations, so Commerce and Humanities students are not at a disadvantage.
+                    </p>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="format-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Section</th>
+                                <th scope="col">Time</th>
+                                <th scope="col">Questions</th>
+                                <th scope="col">Marking</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Quantitative Ability: Short Answer</strong>
+                                    <span class="table-sub">Type in the exact numerical answer. No options.</span>
+                                </td>
+                                <td>40 min</td>
+                                <td>15</td>
+                                <td>+4 for correct, no negative marking</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>Quantitative Ability: MCQ</strong>
+                                    <span class="table-sub">Probability, data interpretation and logical maths puzzles.</span>
+                                </td>
+                                <td>40 min</td>
+                                <td>30</td>
+                                <td>+4 for correct, −1 for incorrect</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>Verbal Ability: MCQ</strong>
+                                    <span class="table-sub">Reading comprehension, paragraph jumbles, logic and critical reasoning.</span>
+                                </td>
+                                <td>40 min</td>
+                                <td>45</td>
+                                <td>+4 for correct, −1 for incorrect</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>Career DNA</strong>
+                                    <span class="table-sub">Situational judgement. Builds your personal report.</span>
+                                </td>
+                                <td>15 min</td>
+                                <td>20</td>
+                                <td>Not scored</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">Total: 135 minutes, 110 questions</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder's Bootcamp -->
+        <section class="section section-grey" id="bootcamp">
+            <div class="container split-layout split-reverse">
+                <div class="split-content">
+                    <p class="section-eyebrow">What high scorers get</p>
+                    <h2 class="section-title">Founder’s Bootcamp</h2>
+                    <p class="section-lead">
+                        A free weekend Startup Sandbox at Prestige University. Network, build a real project and add something concrete to your resume.
+                    </p>
+                    <p class="section-note">
+                        <i class="bi bi-envelope-paper" aria-hidden="true"></i>
+                        Every test taker receives a printed result report at home and a Career DNA report.
+                    </p>
+                </div>
+                <div class="split-media">
+                    <img src="images/nida-bootcamp.jpg" alt="Students collaborating around laptops at Founder's Bootcamp" class="split-img" loading="lazy" width="800" height="533">
+                </div>
+            </div>
+        </section>
+
+        <!-- Eligibility, Assessment Details, Process & Rounds -->
+        <section class="section section-white" id="eligibility">
+            <div class="container">
+                <div class="details-grid">
+                    <!-- Eligibility -->
+                    <div class="detail-block">
+                        <p class="section-eyebrow">Eligibility</p>
+                        <h2 class="section-title-sm">Who can take NIDA?</h2>
+                        <ul class="check-list">
+                            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Class 12 students from any stream – Science, Commerce or Humanities.</li>
+                            <li><i class="bi bi-check-lg" aria-hidden="true"></i> English as a subject in Class 12 is mandatory for admission.</li>
+                            <li><i class="bi bi-check-lg" aria-hidden="true"></i> Mathematics or Applied Mathematics is preferred for admission but is not mandatory to take NIDA.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Assessment Modes -->
+                    <div class="detail-block">
+                        <p class="section-eyebrow">Assessment Modes</p>
+                        <h2 class="section-title-sm">Where and how can you take NIDA?</h2>
+                        <ul class="check-list">
+                            <li><i class="bi bi-laptop" aria-hidden="true"></i> Online from the comfort of your home, under remote proctoring.</li>
+                            <li><i class="bi bi-building" aria-hidden="true"></i> At your school, during a scheduled visit by our admissions team.</li>
+                        </ul>
+                        <p class="fee-callout">
+                            The test fee of <strong>₹500</strong> covers one attempt and includes your application to Prestige University.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Registration Process -->
+                <div class="process-wrap">
+                    <div class="process-header">
+                        <p class="section-eyebrow">Registration Process</p>
+                        <h2 class="section-title-sm">Three steps to your result</h2>
+                    </div>
+                    <div class="steps-grid">
+                        <div class="step-item">
+                            <span class="step-num">1</span>
+                            <h3>Register</h3>
+                            <p>Sign up and pay the ₹500 fee for one attempt at NIDA.</p>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">2</span>
+                            <h3>Take the test</h3>
+                            <p>Sit NIDA online with proctoring, or at your school when our team visits.</p>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">3</span>
+                            <h3>Get your result</h3>
+                            <p>Results are declared on the round dates. A printed result report is posted to your home, with your Career DNA report.</p>
+                        </div>
+                    </div>
+                    <div class="process-cta">
+                        <a href="#enquiry-form-section" class="btn btn-primary js-scroll-enquiry">Start with step 1: Register</a>
+                    </div>
+                </div>
+
+                <!-- Assessment Rounds -->
+                <div class="rounds-wrap">
+                    <div class="process-header">
+                        <p class="section-eyebrow">Admission Rounds</p>
+                        <h2 class="section-title-sm">Four rounds. Pick yours.</h2>
+                        <p class="rounds-intro">Take NIDA at any time before a round closes. Results for everyone who sat the test in between are declared together on the round date.</p>
+                    </div>
+                    <div class="rounds-grid">
+                        <div class="round-item">
+                            <span class="round-name">Early Round</span>
+                            <div class="round-dates">
+                                <div class="round-row"><span>Result date</span><strong>11th January</strong></div>
+                                <div class="round-row"><span>Application deadline</span><strong>13th January</strong></div>
+                                <div class="round-row"><span>Merit list</span><strong>15th January</strong></div>
+                            </div>
+                        </div>
+                        <div class="round-item">
+                            <span class="round-name">Round 1</span>
+                            <div class="round-dates">
+                                <div class="round-row"><span>Result date</span><strong>15th March</strong></div>
+                                <div class="round-row"><span>Application deadline</span><strong>20th March</strong></div>
+                                <div class="round-row"><span>Merit list</span><strong>27th March</strong></div>
+                            </div>
+                        </div>
+                        <div class="round-item">
+                            <span class="round-name">Round 2</span>
+                            <div class="round-dates">
+                                <div class="round-row"><span>Result date</span><strong>17th May</strong></div>
+                                <div class="round-row"><span>Application deadline</span><strong>22nd May</strong></div>
+                                <div class="round-row"><span>Merit list</span><strong>29th May</strong></div>
+                            </div>
+                        </div>
+                        <div class="round-item">
+                            <span class="round-name">Late Round</span>
+                            <div class="round-dates">
+                                <div class="round-row"><span>Result date</span><strong>12th July</strong></div>
+                                <div class="round-row"><span>Application deadline</span><strong>17th July</strong></div>
+                                <div class="round-row"><span>Merit list</span><strong>21st July</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs -->
+        <section class="section section-grey" id="faqs">
+            <div class="container faq-grid">
+                <div class="faq-intro">
+                    <p class="section-eyebrow">Support</p>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-lead">Key details on eligibility, IPMAT alignment, Career DNA, and result rounds.</p>
+                    <a href="#enquiry-form-section" class="btn btn-primary btn-sm js-scroll-enquiry">Enquire Now</a>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Who can take NIDA?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Students of Class 12 from Science, Commerce or Humanities can take NIDA. The test assesses quantitative aptitude, logical reasoning and verbal ability. Mathematics is not mandatory to take NIDA, although individual degree programs may have specific admission requirements. English must be one of your Class 12 subjects.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Do I need to apply for IPMAT to take NIDA?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>No. NIDA is an independent entrance assessment. You can take it whether or not you have applied for IPMAT or any other entrance examination.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Can NIDA help me prepare for IPMAT?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Yes. NIDA assesses several of the core aptitude areas tested in IPMAT. It offers an opportunity to assess your preparedness, identify areas for improvement and gain test-taking experience, while also opening up additional admission opportunities.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>What is a Career DNA Profile?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Your personalised Career DNA Profile helps you understand your strengths and explore academic disciplines and career possibilities aligned with your aptitude. It offers insights that go beyond your entrance test score.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Does NIDA guarantee admission?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>No. NIDA is a competitive entrance assessment. Admission is subject to performance and the selection criteria of the respective programme and institution. However, every test-taker receives a performance report and a personalised Career DNA Profile, irrespective of the admission outcome.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Can I take NIDA more than once?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>The registration fee of ₹500 covers one attempt. For additional attempts, please contact the admissions team.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>When will I receive my results?</span>
+                            <i class="bi bi-plus-lg faq-icon" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Results are announced on scheduled dates across four admission rounds – Early, Round 1, Round 2 and Late. Your results will be announced on the next scheduled result date following your test. A printed copy of your performance report and Career DNA Profile will also be delivered to your home.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <div class="container final-cta-inner">
+                <h2 class="final-cta-title">Your future deserves more than guesswork.</h2>
+                <p class="final-cta-text">
+                    One test. An admission opportunity. A better understanding of yourself. Take NIDA and make a more informed choice about life after Class 12.
+                </p>
+                <div class="final-cta-actions">
+                    <a href="#enquiry-form-section" class="btn btn-light js-scroll-enquiry">Enquire Now</a>
+                    <a href="#enquiry-form-section" class="btn btn-accent js-scroll-enquiry">Register for NIDA – ₹500</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <img src="images/footerlogo.svg" alt="Prestige University" class="footer-logo" width="220" height="55" loading="lazy">
+            <p class="footer-note">NIDA is conducted by Prestige University.</p>
+            <p class="footer-copyright">&copy; 2026 Prestige University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Bottom-Right Actions (Reveal on Scroll) -->
+    <div class="floating-actions" id="floatingActions" aria-label="Quick contact and scroll actions">
+        <a href="tel:+919977208200" class="fab-btn fab-call" aria-label="Call admissions" title="Call +91-9977208200">
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+        </a>
+        <a href="https://wa.me/919977208200" target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp" aria-label="Chat on WhatsApp" title="WhatsApp">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+        </a>
+        <button type="button" class="fab-btn fab-top" id="scrollTopBtn" aria-label="Back to top" title="Back to top">
+            <i class="bi bi-chevron-up" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Sticky Bottom CTA Bar -->
+    <div class="mobile-sticky-cta" aria-label="Mobile quick actions">
+        <a href="#enquiry-form-section" class="btn btn-outline-light btn-sm js-scroll-enquiry">Enquire Now</a>
+        <a href="#enquiry-form-section" class="btn btn-accent btn-sm js-scroll-enquiry">Register Now</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
