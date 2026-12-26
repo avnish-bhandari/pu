@@ -445,6 +445,18 @@ select {
     margin-bottom: 16px;
 }
 
+.npf_wgts {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.npf_wgts iframe {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+}
+
 .enquiry-form {
     display: flex;
     flex-direction: column;
@@ -1355,6 +1367,11 @@ select {
 
     .hero-form-wrap {
         padding: 20px 16px;
+    }
+
+    .npf_wgts,
+    .npf_wgts iframe {
+        height: 680px !important;
     }
 
     .strip-grid {
