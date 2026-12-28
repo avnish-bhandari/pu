@@ -91,25 +91,6 @@ body {
     transition: background-position 0.5s ease;
 }
 
-.hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        90deg,
-        rgba(0, 18, 38, 0.72) 0%,
-        rgba(0, 18, 38, 0.42) 45%,
-        rgba(0, 18, 38, 0.25) 100%
-    ),
-    linear-gradient(
-        180deg,
-        rgba(0, 18, 38, 0.58) 0%,
-        rgba(0, 18, 38, 0.08) 45%,
-        rgba(0, 18, 38, 0.28) 100%
-    );
-    pointer-events: none;
-    z-index: 1;
-}
-
 .hero-container {
     position: relative;
     z-index: 2;
