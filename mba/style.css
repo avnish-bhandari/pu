@@ -875,80 +875,6 @@ body {
     display: block;
 }
 
-/* ==================== MSc Data Science Section ==================== */
-.msc-section {
-    background-color: #ffffff;
-    padding: 52px 28px 64px;
-}
-
-.msc-container {
-    max-width: 1320px;
-    margin: 0 auto;
-}
-
-.msc-outline-title {
-    text-align: center;
-    font-size: 2.15rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    color: transparent;
-    -webkit-text-stroke: 1.2px var(--primary-blue);
-    margin-bottom: 36px;
-}
-
-.msc-grid {
-    display: grid;
-    grid-template-columns: 360px 1fr;
-    gap: 32px;
-    align-items: start;
-}
-
-.msc-image-wrap {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    overflow: hidden;
-    background-color: var(--primary-blue);
-}
-
-.msc-image-wrap img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.msc-content {
-    color: var(--primary-blue);
-}
-
-.msc-description {
-    font-size: 1.22rem;
-    line-height: 1.5;
-    color: var(--primary-blue);
-    margin-bottom: 42px;
-}
-
-.msc-list {
-    list-style: disc;
-    padding-left: 22px;
-    font-size: 1.22rem;
-    line-height: 1.55;
-    color: var(--primary-blue);
-}
-
-.msc-list li {
-    margin-bottom: 4px;
-}
-
-.msc-register-link {
-    color: inherit;
-    text-decoration: none;
-}
-
-.msc-register-link:hover {
-    text-decoration: underline;
-}
-
 /* ==================== Profile Building With PU Section ==================== */
 .profile-section {
     background-color: #ffffff;
@@ -1837,11 +1763,6 @@ body {
         gap: 20px;
     }
 
-    .msc-grid {
-        grid-template-columns: 280px 1fr;
-        gap: 24px;
-    }
-
     .profile-card {
         grid-template-columns: 280px 1fr;
         padding: 28px;
@@ -1953,19 +1874,6 @@ body {
     .sticky-assistant {
         width: 48px;
         height: 48px;
-    }
-
-    .msc-outline-title {
-        font-size: 1.5rem;
-    }
-
-    .msc-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .msc-description,
-    .msc-list {
-        font-size: 1.02rem;
     }
 
     .profile-outline-title {
